@@ -1,0 +1,4070 @@
+[
+  {
+    "sourceRow": 468,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "车路协同云端管控应用",
+    "level1": "自动驾驶和网联车监管服务",
+    "category": "车辆数据接入",
+    "group": "车辆数据接入管理（车辆状态位置数据接入、车辆实时视频数据接入）",
+    "feature": "自动驾驶出租RoboTaxi数据"
+  },
+  {
+    "sourceRow": 469,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "车路协同云端管控应用",
+    "level1": "自动驾驶和网联车监管服务",
+    "category": "车辆数据接入",
+    "group": "车辆数据接入管理（车辆状态位置数据接入、车辆实时视频数据接入）",
+    "feature": "自动驾驶公交RoboBus数据"
+  },
+  {
+    "sourceRow": 470,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "车路协同云端管控应用",
+    "level1": "自动驾驶和网联车监管服务",
+    "category": "车辆数据接入",
+    "group": "车辆数据接入管理（车辆状态位置数据接入、车辆实时视频数据接入）",
+    "feature": "自动驾驶巡检车数据"
+  },
+  {
+    "sourceRow": 471,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "车路协同云端管控应用",
+    "level1": "自动驾驶和网联车监管服务",
+    "category": "车辆数据接入",
+    "group": "车辆数据接入管理（车辆状态位置数据接入、车辆实时视频数据接入）",
+    "feature": "网联车辆OBU数据"
+  },
+  {
+    "sourceRow": 472,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "车路协同云端管控应用",
+    "level1": "自动驾驶和网联车监管服务",
+    "category": "基础信息管理",
+    "group": "用户管理",
+    "feature": "企业管理"
+  },
+  {
+    "sourceRow": 473,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "车路协同云端管控应用",
+    "level1": "自动驾驶和网联车监管服务",
+    "category": "基础信息管理",
+    "group": "用户管理",
+    "feature": "司机/安全员管理"
+  },
+  {
+    "sourceRow": 474,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "车路协同云端管控应用",
+    "level1": "自动驾驶和网联车监管服务",
+    "category": "基础信息管理",
+    "group": "用户管理",
+    "feature": "运营资质管理"
+  },
+  {
+    "sourceRow": 475,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "车路协同云端管控应用",
+    "level1": "自动驾驶和网联车监管服务",
+    "category": "交通运行监控",
+    "group": "RoboTaxi车辆运营监管",
+    "feature": "车辆信息监管"
+  },
+  {
+    "sourceRow": 476,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "车路协同云端管控应用",
+    "level1": "自动驾驶和网联车监管服务",
+    "category": "交通运行监控",
+    "group": "RoboTaxi车辆运营监管",
+    "feature": "车联运营信息监管"
+  },
+  {
+    "sourceRow": 477,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "车路协同云端管控应用",
+    "level1": "自动驾驶和网联车监管服务",
+    "category": "交通运行监控",
+    "group": "RoboTaxi车辆运营监管",
+    "feature": "车辆故障信息"
+  },
+  {
+    "sourceRow": 478,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "车路协同云端管控应用",
+    "level1": "自动驾驶和网联车监管服务",
+    "category": "交通运行监控",
+    "group": "RoboTaxi车辆运营监管",
+    "feature": "安全员接管记录"
+  },
+  {
+    "sourceRow": 479,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "车路协同云端管控应用",
+    "level1": "自动驾驶和网联车监管服务",
+    "category": "交通运行监控",
+    "group": "RoboBus车辆运营监管",
+    "feature": "车辆信息监管"
+  },
+  {
+    "sourceRow": 480,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "车路协同云端管控应用",
+    "level1": "自动驾驶和网联车监管服务",
+    "category": "交通运行监控",
+    "group": "RoboBus车辆运营监管",
+    "feature": "车联运营信息监管"
+  },
+  {
+    "sourceRow": 481,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "车路协同云端管控应用",
+    "level1": "自动驾驶和网联车监管服务",
+    "category": "交通运行监控",
+    "group": "RoboBus车辆运营监管",
+    "feature": "车辆故障信息"
+  },
+  {
+    "sourceRow": 482,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "车路协同云端管控应用",
+    "level1": "自动驾驶和网联车监管服务",
+    "category": "交通运行监控",
+    "group": "RoboBus车辆运营监管",
+    "feature": "安全员接管记录"
+  },
+  {
+    "sourceRow": 483,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "车路协同云端管控应用",
+    "level1": "自动驾驶和网联车监管服务",
+    "category": "交通运行监控",
+    "group": "自动驾驶巡检车辆监管",
+    "feature": "车辆信息监管"
+  },
+  {
+    "sourceRow": 484,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "车路协同云端管控应用",
+    "level1": "自动驾驶和网联车监管服务",
+    "category": "交通运行监控",
+    "group": "自动驾驶巡检车辆监管",
+    "feature": "车联运营信息监管"
+  },
+  {
+    "sourceRow": 485,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "车路协同云端管控应用",
+    "level1": "自动驾驶和网联车监管服务",
+    "category": "交通运行监控",
+    "group": "自动驾驶巡检车辆监管",
+    "feature": "车辆巡检信息监管"
+  },
+  {
+    "sourceRow": 486,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "车路协同云端管控应用",
+    "level1": "自动驾驶和网联车监管服务",
+    "category": "交通运行监控",
+    "group": "自动驾驶巡检车辆监管",
+    "feature": "车辆故障信息"
+  },
+  {
+    "sourceRow": 487,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "车路协同云端管控应用",
+    "level1": "自动驾驶和网联车监管服务",
+    "category": "交通运行监控",
+    "group": "自动驾驶巡检车辆监管",
+    "feature": "安全员接管记录"
+  },
+  {
+    "sourceRow": 488,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "车路协同云端管控应用",
+    "level1": "自动驾驶和网联车监管服务",
+    "category": "交通运行监控",
+    "group": "网联车辆运营监管（车辆实时监控、车辆历史监控、车辆信息管理、交通事件监控）",
+    "feature": "车辆信息监管"
+  },
+  {
+    "sourceRow": 489,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "车路协同云端管控应用",
+    "level1": "自动驾驶和网联车监管服务",
+    "category": "交通运行监控",
+    "group": "网联车辆运营监管（车辆实时监控、车辆历史监控、车辆信息管理、交通事件监控）",
+    "feature": "车联运营信息监管"
+  },
+  {
+    "sourceRow": 490,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "车路协同云端管控应用",
+    "level1": "自动驾驶和网联车监管服务",
+    "category": "交通运行监控",
+    "group": "网联车辆运营监管（车辆实时监控、车辆历史监控、车辆信息管理、交通事件监控）",
+    "feature": "车辆异常驾驶信息监管"
+  },
+  {
+    "sourceRow": 491,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "车路协同云端管控应用",
+    "level1": "自动驾驶和网联车监管服务",
+    "category": "交通运行监控",
+    "group": "网联车辆运营监管（车辆实时监控、车辆历史监控、车辆信息管理、交通事件监控）",
+    "feature": "车辆故障信息"
+  },
+  {
+    "sourceRow": 492,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "车路协同云端管控应用",
+    "level1": "自动驾驶和网联车监管服务",
+    "category": "数据管理中心",
+    "group": "网联车辆运营监管（车辆实时监控、车辆历史监控、车辆信息管理、交通事件监控）",
+    "feature": "车辆数据"
+  },
+  {
+    "sourceRow": 493,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "车路协同云端管控应用",
+    "level1": "自动驾驶和网联车监管服务",
+    "category": "数据管理中心",
+    "group": "网联车辆运营监管（车辆实时监控、车辆历史监控、车辆信息管理、交通事件监控）",
+    "feature": "车载摄像头视频数据"
+  },
+  {
+    "sourceRow": 494,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "车路协同云端管控应用",
+    "level1": "自动驾驶和网联车监管服务",
+    "category": "数据管理中心",
+    "group": "网联车辆运营监管（车辆实时监控、车辆历史监控、车辆信息管理、交通事件监控）",
+    "feature": "车载计算数据"
+  },
+  {
+    "sourceRow": 495,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "车路协同云端管控应用",
+    "level1": "自动驾驶和网联车监管服务",
+    "category": "数据管理中心",
+    "group": "网联车辆运营监管（车辆实时监控、车辆历史监控、车辆信息管理、交通事件监控）",
+    "feature": "OBU报文数据"
+  },
+  {
+    "sourceRow": 496,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "车路协同云端管控应用",
+    "level1": "自动驾驶和网联车监管服务",
+    "category": "交通Dashboard",
+    "group": "网联车辆运营监管（车辆实时监控、车辆历史监控、车辆信息管理、交通事件监控）",
+    "feature": "车辆运行概览数据"
+  },
+  {
+    "sourceRow": 497,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "车路协同云端管控应用",
+    "level1": "自动驾驶和网联车监管服务",
+    "category": "交通Dashboard",
+    "group": "网联车辆运营监管（车辆实时监控、车辆历史监控、车辆信息管理、交通事件监控）",
+    "feature": "交通事件概览数据"
+  },
+  {
+    "sourceRow": 498,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "车路协同云端管控应用",
+    "level1": "自动驾驶和网联车监管服务",
+    "category": "事件发布中心（交通事件发布）",
+    "group": "网联车辆运营监管（车辆实时监控、车辆历史监控、车辆信息管理、交通事件监控）",
+    "feature": "数据概览"
+  },
+  {
+    "sourceRow": 499,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "车路协同云端管控应用",
+    "level1": "自动驾驶和网联车监管服务",
+    "category": "事件发布中心（交通事件发布）",
+    "group": "网联车辆运营监管（车辆实时监控、车辆历史监控、车辆信息管理、交通事件监控）",
+    "feature": "交通事件管理及下发"
+  },
+  {
+    "sourceRow": 500,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "车路协同云端管控应用",
+    "level1": "开放测试道路管控",
+    "category": "设备接入管理",
+    "group": "设备管理",
+    "feature": "Camera信息录入管理"
+  },
+  {
+    "sourceRow": 501,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "车路协同云端管控应用",
+    "level1": "开放测试道路管控",
+    "category": "设备接入管理",
+    "group": "设备管理",
+    "feature": "Lidar信息录入管理"
+  },
+  {
+    "sourceRow": 502,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "车路协同云端管控应用",
+    "level1": "开放测试道路管控",
+    "category": "设备接入管理",
+    "group": "设备管理",
+    "feature": "Ladar信息录入管理"
+  },
+  {
+    "sourceRow": 503,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "车路协同云端管控应用",
+    "level1": "开放测试道路管控",
+    "category": "设备接入管理",
+    "group": "设备管理",
+    "feature": "RSU信息录入管理"
+  },
+  {
+    "sourceRow": 504,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "车路协同云端管控应用",
+    "level1": "开放测试道路管控",
+    "category": "设备接入管理",
+    "group": "设备管理",
+    "feature": "MEC信息录入管理"
+  },
+  {
+    "sourceRow": 505,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "车路协同云端管控应用",
+    "level1": "开放测试道路管控",
+    "category": "设备接入管理",
+    "group": "设备管理",
+    "feature": "Sibox信息录入管理"
+  },
+  {
+    "sourceRow": 506,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "车路协同云端管控应用",
+    "level1": "开放测试道路管控",
+    "category": "设备接入管理",
+    "group": "设备管理",
+    "feature": "交通标识信息录入管理"
+  },
+  {
+    "sourceRow": 507,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "车路协同云端管控应用",
+    "level1": "开放测试道路管控",
+    "category": "设备接入管理",
+    "group": "设备管理",
+    "feature": "智慧灯杆信息录入管理"
+  },
+  {
+    "sourceRow": 508,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "车路协同云端管控应用",
+    "level1": "开放测试道路管控",
+    "category": "设备接入管理",
+    "group": "设备管理",
+    "feature": "智慧井盖信息录入管理"
+  },
+  {
+    "sourceRow": 509,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "车路协同云端管控应用",
+    "level1": "开放测试道路管控",
+    "category": "设备接入管理",
+    "group": "设备管理",
+    "feature": "智慧道钉信息录入管理"
+  },
+  {
+    "sourceRow": 510,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "车路协同云端管控应用",
+    "level1": "开放测试道路管控",
+    "category": "设备接入管理",
+    "group": "设备管理",
+    "feature": "地下管网信息录入管理"
+  },
+  {
+    "sourceRow": 511,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "车路协同云端管控应用",
+    "level1": "开放测试道路管控",
+    "category": "设备接入管理",
+    "group": "协议解析",
+    "feature": "RTSP"
+  },
+  {
+    "sourceRow": 512,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "车路协同云端管控应用",
+    "level1": "开放测试道路管控",
+    "category": "设备接入管理",
+    "group": "协议解析",
+    "feature": "TCP"
+  },
+  {
+    "sourceRow": 513,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "车路协同云端管控应用",
+    "level1": "开放测试道路管控",
+    "category": "设备接入管理",
+    "group": "协议解析",
+    "feature": "HTTP"
+  },
+  {
+    "sourceRow": 514,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "车路协同云端管控应用",
+    "level1": "开放测试道路管控",
+    "category": "设备接入管理",
+    "group": "协议解析",
+    "feature": "MQTT"
+  },
+  {
+    "sourceRow": 515,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "车路协同云端管控应用",
+    "level1": "开放测试道路管控",
+    "category": "设备接入管理",
+    "group": "协议解析",
+    "feature": "WEBSocket"
+  },
+  {
+    "sourceRow": 516,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "车路协同云端管控应用",
+    "level1": "开放测试道路管控",
+    "category": "设备接入管理",
+    "group": "协议解析",
+    "feature": "coap"
+  },
+  {
+    "sourceRow": 517,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "车路协同云端管控应用",
+    "level1": "开放测试道路管控",
+    "category": "设备接入管理",
+    "group": "格式转换",
+    "feature": "格式转换器"
+  },
+  {
+    "sourceRow": 518,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "车路协同云端管控应用",
+    "level1": "开放测试道路管控",
+    "category": "设备接入管理",
+    "group": "格式转换",
+    "feature": "转换器配置管理"
+  },
+  {
+    "sourceRow": 519,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "车路协同云端管控应用",
+    "level1": "开放测试道路管控",
+    "category": "设备接入管理",
+    "group": "数据道路",
+    "feature": "数据传输通道"
+  },
+  {
+    "sourceRow": 520,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "车路协同云端管控应用",
+    "level1": "开放测试道路管控",
+    "category": "设备接入管理",
+    "group": "数据存储",
+    "feature": "数据分级存储"
+  },
+  {
+    "sourceRow": 521,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "车路协同云端管控应用",
+    "level1": "开放测试道路管控",
+    "category": "道路管理",
+    "group": "道路信息管理",
+    "feature": "道路管理"
+  },
+  {
+    "sourceRow": 522,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "车路协同云端管控应用",
+    "level1": "开放测试道路管控",
+    "category": "道路管理",
+    "group": "道路信息管理",
+    "feature": "路口管理"
+  },
+  {
+    "sourceRow": 523,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "车路协同云端管控应用",
+    "level1": "开放测试道路管控",
+    "category": "设备在线监测",
+    "group": "状态监测（设备运行监控）",
+    "feature": "故障告警"
+  },
+  {
+    "sourceRow": 524,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "车路协同云端管控应用",
+    "level1": "开放测试道路管控",
+    "category": "设备在线监测",
+    "group": "统计分析（设备Dashboard）",
+    "feature": "数据统计"
+  },
+  {
+    "sourceRow": 525,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "车路协同云端管控应用",
+    "level1": "开放测试道路管控",
+    "category": "设备在线监测",
+    "group": "统计分析（设备Dashboard）",
+    "feature": "稳定性分析"
+  },
+  {
+    "sourceRow": 526,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "车路协同云端管控应用",
+    "level1": "开放测试道路管控",
+    "category": "设备拓扑视图",
+    "group": "空间分布（空间分布展示）",
+    "feature": "地图展示"
+  },
+  {
+    "sourceRow": 527,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "车路协同云端管控应用",
+    "level1": "开放测试道路管控",
+    "category": "设备拓扑视图",
+    "group": "空间分布（空间分布展示）",
+    "feature": "查看详情"
+  },
+  {
+    "sourceRow": 528,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "车路协同云端管控应用",
+    "level1": "开放测试道路管控",
+    "category": "设备拓扑视图",
+    "group": "网络分布（网络拓扑展示）",
+    "feature": "拓扑展示"
+  },
+  {
+    "sourceRow": 529,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "车路协同云端管控应用",
+    "level1": "开放测试道路管控",
+    "category": "设备拓扑视图",
+    "group": "载体服务查询（载体分布展示）",
+    "feature": "地图展示"
+  },
+  {
+    "sourceRow": 530,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "车路协同云端管控应用",
+    "level1": "开放测试道路管控",
+    "category": "设备拓扑视图",
+    "group": "载体服务查询（载体分布展示）",
+    "feature": "详情查看"
+  },
+  {
+    "sourceRow": 531,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "车路协同云端管控应用",
+    "level1": "开放测试道路管控",
+    "category": "设备运维管理",
+    "group": "设备报修",
+    "feature": "故障报修"
+  },
+  {
+    "sourceRow": 532,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "车路协同云端管控应用",
+    "level1": "开放测试道路管控",
+    "category": "设备运维管理",
+    "group": "设备报修",
+    "feature": "设备报修历史记录"
+  },
+  {
+    "sourceRow": 533,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "车路协同云端管控应用",
+    "level1": "开放测试道路管控",
+    "category": "设备运维管理",
+    "group": "设备维修",
+    "feature": "故障维修"
+  },
+  {
+    "sourceRow": 534,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "车路协同云端管控应用",
+    "level1": "开放测试道路管控",
+    "category": "设备运维管理",
+    "group": "设备维修",
+    "feature": "设备修复历史记录"
+  },
+  {
+    "sourceRow": 535,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "车路协同云端管控应用",
+    "level1": "开放测试道路管控",
+    "category": "设备运维管理",
+    "group": "设备维修",
+    "feature": "维修流程配置"
+  },
+  {
+    "sourceRow": 536,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "车路协同云端管控应用",
+    "level1": "开放测试道路管控",
+    "category": "设备运维管理",
+    "group": "远程管理（远程OTA升级）",
+    "feature": "指令下发通路"
+  },
+  {
+    "sourceRow": 537,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "车路协同云端管控应用",
+    "level1": "开放测试道路管控",
+    "category": "设备运维管理",
+    "group": "远程管理（远程OTA升级）",
+    "feature": "设备重启"
+  },
+  {
+    "sourceRow": 538,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "车路协同云端管控应用",
+    "level1": "开放测试道路管控",
+    "category": "设备运维管理",
+    "group": "远程管理（远程OTA升级）",
+    "feature": "配置变更"
+  },
+  {
+    "sourceRow": 539,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "车路协同云端管控应用",
+    "level1": "开放测试道路管控",
+    "category": "设备运维管理",
+    "group": "远程管理（远程OTA升级）",
+    "feature": "差分包制作"
+  },
+  {
+    "sourceRow": 540,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "车路协同云端管控应用",
+    "level1": "开放测试道路管控",
+    "category": "设备运维管理",
+    "group": "远程管理（远程OTA升级）",
+    "feature": "远程升级"
+  },
+  {
+    "sourceRow": 541,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "车路协同云端管控应用",
+    "level1": "开放测试道路管控",
+    "category": "设备运维管理",
+    "group": "预测维护（设备运维配置）",
+    "feature": "建立设备数字模型"
+  },
+  {
+    "sourceRow": 542,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "车路协同云端管控应用",
+    "level1": "开放测试道路管控",
+    "category": "设备运维管理",
+    "group": "预测维护（设备运维配置）",
+    "feature": "AI数据分析报告"
+  },
+  {
+    "sourceRow": 543,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "车路协同云端管控应用",
+    "level1": "开放测试道路管控",
+    "category": "设备运维管理",
+    "group": "预测维护（设备运维配置）",
+    "feature": "维修提醒"
+  },
+  {
+    "sourceRow": 544,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "车路协同云端管控应用",
+    "level1": "开放测试道路管控",
+    "category": "设备运维管理",
+    "group": "预测维护（设备运维配置）",
+    "feature": "故障预警"
+  },
+  {
+    "sourceRow": 545,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "车路协同云端管控应用",
+    "level1": "开放测试道路管控",
+    "category": "测试场景发布",
+    "group": "V2X测试场景发布",
+    "feature": "V2X场景管理"
+  },
+  {
+    "sourceRow": 546,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "车路协同云端管控应用",
+    "level1": "开放测试道路管控",
+    "category": "测试场景发布",
+    "group": "V2X测试场景发布",
+    "feature": "V2X下发任务管理"
+  },
+  {
+    "sourceRow": 547,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "车路协同云端管控应用",
+    "level1": "开放测试道路管控",
+    "category": "测试场景发布",
+    "group": "V2X测试场景发布",
+    "feature": "V2X下发策略管理"
+  },
+  {
+    "sourceRow": 548,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "车路协同云端管控应用",
+    "level1": "开放测试道路管控",
+    "category": "测试场景发布",
+    "group": "V2X测试场景发布",
+    "feature": "V2X测试结果查询"
+  },
+  {
+    "sourceRow": 549,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "车路协同云端管控应用",
+    "level1": "开放测试道路管控",
+    "category": "测试场景发布",
+    "group": "V2X测试场景发布",
+    "feature": "V2X测试分析"
+  },
+  {
+    "sourceRow": 550,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "车路协同云端管控应用",
+    "level1": "开放测试道路管控",
+    "category": "测试场景发布",
+    "group": "V2X场景库管理",
+    "feature": "感知数据共享"
+  },
+  {
+    "sourceRow": 551,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "车路协同云端管控应用",
+    "level1": "开放测试道路管控",
+    "category": "测试场景发布",
+    "group": "V2X场景库管理",
+    "feature": "协作式变道"
+  },
+  {
+    "sourceRow": 552,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "车路协同云端管控应用",
+    "level1": "开放测试道路管控",
+    "category": "测试场景发布",
+    "group": "V2X场景库管理",
+    "feature": "协作式车辆汇入"
+  },
+  {
+    "sourceRow": 553,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "车路协同云端管控应用",
+    "level1": "开放测试道路管控",
+    "category": "测试场景发布",
+    "group": "V2X场景库管理",
+    "feature": "协作式交叉口通行"
+  },
+  {
+    "sourceRow": 554,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "车路协同云端管控应用",
+    "level1": "开放测试道路管控",
+    "category": "测试场景发布",
+    "group": "V2X场景库管理",
+    "feature": "差分数据服务"
+  },
+  {
+    "sourceRow": 555,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "车路协同云端管控应用",
+    "level1": "开放测试道路管控",
+    "category": "测试场景发布",
+    "group": "V2X场景库管理",
+    "feature": "动态车道管理"
+  },
+  {
+    "sourceRow": 556,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "车路协同云端管控应用",
+    "level1": "开放测试道路管控",
+    "category": "测试场景发布",
+    "group": "V2X场景库管理",
+    "feature": "协作式优先车辆通行"
+  },
+  {
+    "sourceRow": 557,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "车路协同云端管控应用",
+    "level1": "开放测试道路管控",
+    "category": "测试场景发布",
+    "group": "V2X场景库管理",
+    "feature": "场站路径引导服务"
+  },
+  {
+    "sourceRow": 558,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "车路协同云端管控应用",
+    "level1": "开放测试道路管控",
+    "category": "测试场景发布",
+    "group": "V2X场景库管理",
+    "feature": "浮动车数据采集"
+  },
+  {
+    "sourceRow": 559,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "车路协同云端管控应用",
+    "level1": "开放测试道路管控",
+    "category": "测试场景发布",
+    "group": "V2X场景库管理",
+    "feature": "弱势交通参与者安全通行"
+  },
+  {
+    "sourceRow": 560,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "车路协同云端管控应用",
+    "level1": "开放测试道路管控",
+    "category": "测试场景发布",
+    "group": "V2X场景库管理",
+    "feature": "协作式车辆编队管理"
+  },
+  {
+    "sourceRow": 561,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "车路协同云端管控应用",
+    "level1": "开放测试道路管控",
+    "category": "一致性测试平台",
+    "group": "主视图",
+    "feature": "测试次数"
+  },
+  {
+    "sourceRow": 562,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "车路协同云端管控应用",
+    "level1": "开放测试道路管控",
+    "category": "一致性测试平台",
+    "group": "主视图",
+    "feature": "上次测试时间"
+  },
+  {
+    "sourceRow": 563,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "车路协同云端管控应用",
+    "level1": "开放测试道路管控",
+    "category": "一致性测试平台",
+    "group": "主视图",
+    "feature": "测试成功次数"
+  },
+  {
+    "sourceRow": 564,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "车路协同云端管控应用",
+    "level1": "开放测试道路管控",
+    "category": "一致性测试平台",
+    "group": "主视图",
+    "feature": "测试失败次数"
+  },
+  {
+    "sourceRow": 565,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "车路协同云端管控应用",
+    "level1": "开放测试道路管控",
+    "category": "一致性测试平台",
+    "group": "主视图",
+    "feature": "近7天测试次数"
+  },
+  {
+    "sourceRow": 566,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "车路协同云端管控应用",
+    "level1": "开放测试道路管控",
+    "category": "一致性测试平台",
+    "group": "工具模块",
+    "feature": "基础功能测试"
+  },
+  {
+    "sourceRow": 567,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "车路协同云端管控应用",
+    "level1": "开放测试道路管控",
+    "category": "一致性测试平台",
+    "group": "工具模块",
+    "feature": "密码运算测试"
+  },
+  {
+    "sourceRow": 568,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "车路协同云端管控应用",
+    "level1": "开放测试道路管控",
+    "category": "一致性测试平台",
+    "group": "单步测试模块",
+    "feature": "注册证书申请测试"
+  },
+  {
+    "sourceRow": 569,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "车路协同云端管控应用",
+    "level1": "开放测试道路管控",
+    "category": "一致性测试平台",
+    "group": "单步测试模块",
+    "feature": "注册证书更新测试"
+  },
+  {
+    "sourceRow": 570,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "车路协同云端管控应用",
+    "level1": "开放测试道路管控",
+    "category": "一致性测试平台",
+    "group": "单步测试模块",
+    "feature": "消息证书申请测试"
+  },
+  {
+    "sourceRow": 571,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "车路协同云端管控应用",
+    "level1": "开放测试道路管控",
+    "category": "一致性测试平台",
+    "group": "单步测试模块",
+    "feature": "消息证书下载测试"
+  },
+  {
+    "sourceRow": 572,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "车路协同云端管控应用",
+    "level1": "开放测试道路管控",
+    "category": "一致性测试平台",
+    "group": "单步测试模块",
+    "feature": "应用证书申请测试"
+  },
+  {
+    "sourceRow": 573,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "车路协同云端管控应用",
+    "level1": "开放测试道路管控",
+    "category": "一致性测试平台",
+    "group": "单步测试模块",
+    "feature": "应用证书下载测试"
+  },
+  {
+    "sourceRow": 574,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "车路协同云端管控应用",
+    "level1": "开放测试道路管控",
+    "category": "一致性测试平台",
+    "group": "离线检验测试模块",
+    "feature": "注册证书申请校验"
+  },
+  {
+    "sourceRow": 575,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "车路协同云端管控应用",
+    "level1": "开放测试道路管控",
+    "category": "一致性测试平台",
+    "group": "离线检验测试模块",
+    "feature": "注册证书更新校验"
+  },
+  {
+    "sourceRow": 576,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "车路协同云端管控应用",
+    "level1": "开放测试道路管控",
+    "category": "一致性测试平台",
+    "group": "离线检验测试模块",
+    "feature": "消息证书申请校验"
+  },
+  {
+    "sourceRow": 577,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "车路协同云端管控应用",
+    "level1": "开放测试道路管控",
+    "category": "一致性测试平台",
+    "group": "离线检验测试模块",
+    "feature": "消息证书下载校验"
+  },
+  {
+    "sourceRow": 578,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "车路协同云端管控应用",
+    "level1": "开放测试道路管控",
+    "category": "一致性测试平台",
+    "group": "离线检验测试模块",
+    "feature": "应用证书申请校验"
+  },
+  {
+    "sourceRow": 579,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "车路协同云端管控应用",
+    "level1": "开放测试道路管控",
+    "category": "一致性测试平台",
+    "group": "离线检验测试模块",
+    "feature": "应用证书下载校验"
+  },
+  {
+    "sourceRow": 580,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "车路协同云端管控应用",
+    "level1": "开放测试道路管控",
+    "category": "一致性测试平台",
+    "group": "在线检验测试模块",
+    "feature": "注册证书申请校验"
+  },
+  {
+    "sourceRow": 581,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "车路协同云端管控应用",
+    "level1": "开放测试道路管控",
+    "category": "一致性测试平台",
+    "group": "在线检验测试模块",
+    "feature": "注册证书更新校验"
+  },
+  {
+    "sourceRow": 582,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "车路协同云端管控应用",
+    "level1": "开放测试道路管控",
+    "category": "一致性测试平台",
+    "group": "在线检验测试模块",
+    "feature": "消息证书申请校验"
+  },
+  {
+    "sourceRow": 583,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "车路协同云端管控应用",
+    "level1": "开放测试道路管控",
+    "category": "一致性测试平台",
+    "group": "在线检验测试模块",
+    "feature": "消息证书下载校验"
+  },
+  {
+    "sourceRow": 584,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "车路协同云端管控应用",
+    "level1": "开放测试道路管控",
+    "category": "一致性测试平台",
+    "group": "在线检验测试模块",
+    "feature": "应用证书申请校验"
+  },
+  {
+    "sourceRow": 585,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "车路协同云端管控应用",
+    "level1": "开放测试道路管控",
+    "category": "一致性测试平台",
+    "group": "在线检验测试模块",
+    "feature": "应用证书下载校验"
+  },
+  {
+    "sourceRow": 586,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "车路协同云端管控应用",
+    "level1": "开放测试道路管控",
+    "category": "一致性测试平台",
+    "group": "云端自动测试模块",
+    "feature": "注册证书申请测试用例接口"
+  },
+  {
+    "sourceRow": 587,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "车路协同云端管控应用",
+    "level1": "开放测试道路管控",
+    "category": "一致性测试平台",
+    "group": "云端自动测试模块",
+    "feature": "注册证书更新测试用例接口"
+  },
+  {
+    "sourceRow": 588,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "车路协同云端管控应用",
+    "level1": "开放测试道路管控",
+    "category": "一致性测试平台",
+    "group": "云端自动测试模块",
+    "feature": "消息证书申请测试用例接口"
+  },
+  {
+    "sourceRow": 589,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "车路协同云端管控应用",
+    "level1": "开放测试道路管控",
+    "category": "一致性测试平台",
+    "group": "云端自动测试模块",
+    "feature": "消息证书下载测试用例接口"
+  },
+  {
+    "sourceRow": 590,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "车路协同云端管控应用",
+    "level1": "开放测试道路管控",
+    "category": "一致性测试平台",
+    "group": "云端自动测试模块",
+    "feature": "应用证书申请测试用例接口"
+  },
+  {
+    "sourceRow": 591,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "车路协同云端管控应用",
+    "level1": "开放测试道路管控",
+    "category": "一致性测试平台",
+    "group": "云端自动测试模块",
+    "feature": "应用证书下载测试用例接口"
+  },
+  {
+    "sourceRow": 592,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "车路协同云端管控应用",
+    "level1": "开放测试道路管控",
+    "category": "一致性测试平台",
+    "group": "云端自动测试模块",
+    "feature": "全部测试"
+  },
+  {
+    "sourceRow": 593,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "车路协同云端管控应用",
+    "level1": "开放测试道路管控",
+    "category": "一致性测试平台",
+    "group": "终端自动测试模块",
+    "feature": "注册证书申请测试反向用例接口"
+  },
+  {
+    "sourceRow": 594,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "车路协同云端管控应用",
+    "level1": "开放测试道路管控",
+    "category": "一致性测试平台",
+    "group": "终端自动测试模块",
+    "feature": "注册证书更新测反向试用例接口"
+  },
+  {
+    "sourceRow": 595,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "车路协同云端管控应用",
+    "level1": "开放测试道路管控",
+    "category": "一致性测试平台",
+    "group": "终端自动测试模块",
+    "feature": "消息证书申请测试反向用例接口"
+  },
+  {
+    "sourceRow": 596,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "车路协同云端管控应用",
+    "level1": "开放测试道路管控",
+    "category": "一致性测试平台",
+    "group": "终端自动测试模块",
+    "feature": "消息证书下载测试反向用例接口"
+  },
+  {
+    "sourceRow": 597,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "车路协同云端管控应用",
+    "level1": "开放测试道路管控",
+    "category": "一致性测试平台",
+    "group": "终端自动测试模块",
+    "feature": "应用证书申请测试反向用例接口"
+  },
+  {
+    "sourceRow": 598,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "车路协同云端管控应用",
+    "level1": "开放测试道路管控",
+    "category": "一致性测试平台",
+    "group": "终端自动测试模块",
+    "feature": "应用证书下载测试反向用例接口"
+  },
+  {
+    "sourceRow": 599,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "车路协同云端管控应用",
+    "level1": "开放测试道路管控",
+    "category": "一致性测试平台",
+    "group": "系统配置",
+    "feature": "选择配置"
+  },
+  {
+    "sourceRow": 600,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "车路协同云端管控应用",
+    "level1": "开放测试道路管控",
+    "category": "一致性测试平台",
+    "group": "系统配置",
+    "feature": "云平台地址"
+  },
+  {
+    "sourceRow": 601,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "车路协同云端管控应用",
+    "level1": "开放测试道路管控",
+    "category": "一致性测试平台",
+    "group": "系统配置",
+    "feature": "ROOTCA证书"
+  },
+  {
+    "sourceRow": 602,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "车路协同云端管控应用",
+    "level1": "开放测试道路管控",
+    "category": "一致性测试平台",
+    "group": "系统配置",
+    "feature": "ICA证书"
+  },
+  {
+    "sourceRow": 603,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "车路协同云端管控应用",
+    "level1": "开放测试道路管控",
+    "category": "一致性测试平台",
+    "group": "系统配置",
+    "feature": "ARA证书"
+  },
+  {
+    "sourceRow": 604,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "车路协同云端管控应用",
+    "level1": "开放测试道路管控",
+    "category": "一致性测试平台",
+    "group": "系统配置",
+    "feature": "ARA签名私钥"
+  },
+  {
+    "sourceRow": 605,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "车路协同云端管控应用",
+    "level1": "开放测试道路管控",
+    "category": "一致性测试平台",
+    "group": "系统配置",
+    "feature": "ARA加密私钥"
+  },
+  {
+    "sourceRow": 606,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "车路协同云端管控应用",
+    "level1": "开放测试道路管控",
+    "category": "一致性测试平台",
+    "group": "系统配置",
+    "feature": "ARA密钥索引"
+  },
+  {
+    "sourceRow": 607,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "车路协同云端管控应用",
+    "level1": "开放测试道路管控",
+    "category": "一致性测试平台",
+    "group": "系统配置",
+    "feature": "PCA证书"
+  },
+  {
+    "sourceRow": 608,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "车路协同云端管控应用",
+    "level1": "开放测试道路管控",
+    "category": "一致性测试平台",
+    "group": "系统配置",
+    "feature": "PRA证书"
+  },
+  {
+    "sourceRow": 609,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "车路协同云端管控应用",
+    "level1": "开放测试道路管控",
+    "category": "一致性测试平台",
+    "group": "系统配置",
+    "feature": "PRA签名私钥"
+  },
+  {
+    "sourceRow": 610,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "车路协同云端管控应用",
+    "level1": "开放测试道路管控",
+    "category": "一致性测试平台",
+    "group": "系统配置",
+    "feature": "PRA加密私钥"
+  },
+  {
+    "sourceRow": 611,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "车路协同云端管控应用",
+    "level1": "开放测试道路管控",
+    "category": "一致性测试平台",
+    "group": "系统配置",
+    "feature": "PRA密钥索引"
+  },
+  {
+    "sourceRow": 612,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "车路协同云端管控应用",
+    "level1": "开放测试道路管控",
+    "category": "一致性测试平台",
+    "group": "系统配置",
+    "feature": "EC证书"
+  },
+  {
+    "sourceRow": 613,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "车路协同云端管控应用",
+    "level1": "开放测试道路管控",
+    "category": "一致性测试平台",
+    "group": "系统配置",
+    "feature": "EC私钥"
+  },
+  {
+    "sourceRow": 614,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "车路协同云端管控应用",
+    "level1": "开放测试道路管控",
+    "category": "一致性测试平台",
+    "group": "系统配置",
+    "feature": "ECA证书"
+  },
+  {
+    "sourceRow": 615,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "车路协同云端管控应用",
+    "level1": "开放测试道路管控",
+    "category": "一致性测试平台",
+    "group": "系统配置",
+    "feature": "ECA私钥"
+  },
+  {
+    "sourceRow": 616,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "车路协同云端管控应用",
+    "level1": "开放测试道路管控",
+    "category": "一致性测试平台",
+    "group": "系统配置",
+    "feature": "ECA密钥索引"
+  },
+  {
+    "sourceRow": 617,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "车路协同云端管控应用",
+    "level1": "开放测试道路管控",
+    "category": "一致性测试平台",
+    "group": "用户管理",
+    "feature": "用户添加"
+  },
+  {
+    "sourceRow": 618,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "车路协同云端管控应用",
+    "level1": "开放测试道路管控",
+    "category": "一致性测试平台",
+    "group": "用户管理",
+    "feature": "用户修改"
+  },
+  {
+    "sourceRow": 619,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "车路协同云端管控应用",
+    "level1": "开放测试道路管控",
+    "category": "一致性测试平台",
+    "group": "用户管理",
+    "feature": "用户删除"
+  },
+  {
+    "sourceRow": 620,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "车路协同云端管控应用",
+    "level1": "开放测试道路管控",
+    "category": "一致性测试平台",
+    "group": "数据库管理",
+    "feature": "查看"
+  },
+  {
+    "sourceRow": 621,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "车路协同云端管控应用",
+    "level1": "开放测试道路管控",
+    "category": "一致性测试平台",
+    "group": "权限管理",
+    "feature": "角色添加"
+  },
+  {
+    "sourceRow": 622,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "车路协同云端管控应用",
+    "level1": "开放测试道路管控",
+    "category": "一致性测试平台",
+    "group": "权限管理",
+    "feature": "角色修改"
+  },
+  {
+    "sourceRow": 623,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "车路协同云端管控应用",
+    "level1": "开放测试道路管控",
+    "category": "一致性测试平台",
+    "group": "权限管理",
+    "feature": "角色删除"
+  },
+  {
+    "sourceRow": 624,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "车路协同云端管控应用",
+    "level1": "开放测试道路管控",
+    "category": "一致性测试平台",
+    "group": "车端IP配置",
+    "feature": "车端IP添加"
+  },
+  {
+    "sourceRow": 625,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "车路协同云端管控应用",
+    "level1": "开放测试道路管控",
+    "category": "一致性测试平台",
+    "group": "车端IP配置",
+    "feature": "车端IP删除"
+  },
+  {
+    "sourceRow": 626,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "车路协同云端管控应用",
+    "level1": "开放测试道路管控",
+    "category": "一致性测试平台",
+    "group": "车端IP配置",
+    "feature": "车端IP修改"
+  },
+  {
+    "sourceRow": 627,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "基于数字孪生的可视化大屏软件系统",
+    "level1": "基础数据概览",
+    "category": "路侧设备展示",
+    "group": "路侧通讯设备",
+    "feature": "车端IP修改"
+  },
+  {
+    "sourceRow": 628,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "基于数字孪生的可视化大屏软件系统",
+    "level1": "基础数据概览",
+    "category": "路侧设备展示",
+    "group": "路侧感知设备",
+    "feature": "车端IP修改"
+  },
+  {
+    "sourceRow": 629,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "基于数字孪生的可视化大屏软件系统",
+    "level1": "基础数据概览",
+    "category": "路侧设备展示",
+    "group": "路侧计算设备",
+    "feature": "车端IP修改"
+  },
+  {
+    "sourceRow": 630,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "基于数字孪生的可视化大屏软件系统",
+    "level1": "基础数据概览",
+    "category": "智能车辆展示",
+    "group": "网联车辆",
+    "feature": "车端IP修改"
+  },
+  {
+    "sourceRow": 631,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "基于数字孪生的可视化大屏软件系统",
+    "level1": "基础数据概览",
+    "category": "智能车辆展示",
+    "group": "自动驾驶车辆",
+    "feature": "车端IP修改"
+  },
+  {
+    "sourceRow": 632,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "基于数字孪生的可视化大屏软件系统",
+    "level1": "基础数据概览",
+    "category": "智能车辆展示",
+    "group": "园区新物种车辆",
+    "feature": "车端IP修改"
+  },
+  {
+    "sourceRow": 633,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "基于数字孪生的可视化大屏软件系统",
+    "level1": "基础数据概览",
+    "category": "城市交通展示（智慧交通）",
+    "group": "园区新物种车辆",
+    "feature": "车端IP修改"
+  },
+  {
+    "sourceRow": 634,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "基于数字孪生的可视化大屏软件系统",
+    "level1": "基础数据概览",
+    "category": "数据开放展示",
+    "group": "园区新物种车辆",
+    "feature": "车端IP修改"
+  },
+  {
+    "sourceRow": 635,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "基于数字孪生的可视化大屏软件系统",
+    "level1": "重点指标展示",
+    "category": "数据开放展示",
+    "group": "城市安全",
+    "feature": "车端IP修改"
+  },
+  {
+    "sourceRow": 636,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "基于数字孪生的可视化大屏软件系统",
+    "level1": "重点指标展示",
+    "category": "数据开放展示",
+    "group": "畅通出行（交通拥堵）",
+    "feature": "车端IP修改"
+  },
+  {
+    "sourceRow": 637,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "基于数字孪生的可视化大屏软件系统",
+    "level1": "重点指标展示",
+    "category": "数据开放展示",
+    "group": "绿色便民（城市碳排）",
+    "feature": "车端IP修改"
+  },
+  {
+    "sourceRow": 638,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "基于数字孪生的可视化大屏软件系统",
+    "level1": "重点路口展示",
+    "category": "数据开放展示",
+    "group": "实时视频",
+    "feature": "车端IP修改"
+  },
+  {
+    "sourceRow": 639,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "基于数字孪生的可视化大屏软件系统",
+    "level1": "重点路口展示",
+    "category": "数据开放展示",
+    "group": "感知数据模型渲染",
+    "feature": "车端IP修改"
+  },
+  {
+    "sourceRow": 640,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "基于数字孪生的可视化大屏软件系统",
+    "level1": "重点路口展示",
+    "category": "数据开放展示",
+    "group": "感知数据统计",
+    "feature": "车端IP修改"
+  },
+  {
+    "sourceRow": 641,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "基于数字孪生的可视化大屏软件系统",
+    "level1": "重点路口展示",
+    "category": "数据开放展示",
+    "group": "感知事件统计",
+    "feature": "车端IP修改"
+  },
+  {
+    "sourceRow": 642,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "基于数字孪生的可视化大屏软件系统",
+    "level1": "重点路口展示",
+    "category": "数据开放展示",
+    "group": "感知事件回放",
+    "feature": "车端IP修改"
+  },
+  {
+    "sourceRow": 643,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "基于数字孪生的可视化大屏软件系统",
+    "level1": "重点路口展示",
+    "category": "数据开放展示",
+    "group": "信控数据监控（信控仿真）",
+    "feature": "车端IP修改"
+  },
+  {
+    "sourceRow": 644,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "基于数字孪生的可视化大屏软件系统",
+    "level1": "重点路口展示",
+    "category": "数据开放展示",
+    "group": "信号灯数据",
+    "feature": "车端IP修改"
+  },
+  {
+    "sourceRow": 645,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "基于数字孪生的可视化大屏软件系统",
+    "level1": "重点车辆展示",
+    "category": "自动驾驶出租车",
+    "group": "车辆信息",
+    "feature": "车端IP修改"
+  },
+  {
+    "sourceRow": 646,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "基于数字孪生的可视化大屏软件系统",
+    "level1": "重点车辆展示",
+    "category": "自动驾驶公交车",
+    "group": "车辆信息",
+    "feature": "车端IP修改"
+  },
+  {
+    "sourceRow": 647,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "基于数字孪生的可视化大屏软件系统",
+    "level1": "重点车辆展示",
+    "category": "自动驾驶公交车",
+    "group": "车辆运营信息",
+    "feature": "车端IP修改"
+  },
+  {
+    "sourceRow": 648,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "基于数字孪生的可视化大屏软件系统",
+    "level1": "重点车辆展示",
+    "category": "自动驾驶公交车",
+    "group": "车辆线路信息",
+    "feature": "车端IP修改"
+  },
+  {
+    "sourceRow": 649,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "基于数字孪生的可视化大屏软件系统",
+    "level1": "重点车辆展示",
+    "category": "自动驾驶公交车",
+    "group": "车端视频",
+    "feature": "车端IP修改"
+  },
+  {
+    "sourceRow": 650,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "基于数字孪生的可视化大屏软件系统",
+    "level1": "重点车辆展示",
+    "category": "自动驾驶巡检车辆监管（功能改造）",
+    "group": "车辆信息",
+    "feature": "车端IP修改"
+  },
+  {
+    "sourceRow": 651,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "基于数字孪生的可视化大屏软件系统",
+    "level1": "重点车辆展示",
+    "category": "自动驾驶巡检车辆监管（功能改造）",
+    "group": "车辆运营信息",
+    "feature": "车端IP修改"
+  },
+  {
+    "sourceRow": 652,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "基于数字孪生的可视化大屏软件系统",
+    "level1": "重点车辆展示",
+    "category": "自动驾驶巡检车辆监管（功能改造）",
+    "group": "车辆巡检数据",
+    "feature": "车端IP修改"
+  },
+  {
+    "sourceRow": 653,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "基于数字孪生的可视化大屏软件系统",
+    "level1": "城市事件可视化",
+    "category": "自动驾驶巡检车辆监管（功能改造）",
+    "group": "巡检车信息统计",
+    "feature": "车端IP修改"
+  },
+  {
+    "sourceRow": 654,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "基于数字孪生的可视化大屏软件系统",
+    "level1": "城市事件可视化",
+    "category": "自动驾驶巡检车辆监管（功能改造）",
+    "group": "巡检车事件统计",
+    "feature": "车端IP修改"
+  },
+  {
+    "sourceRow": 655,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "基于数字孪生的可视化大屏软件系统",
+    "level1": "城市事件可视化",
+    "category": "自动驾驶巡检车辆监管（功能改造）",
+    "group": "今日概览（事件趋势、事件类别）",
+    "feature": "车端IP修改"
+  },
+  {
+    "sourceRow": 656,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "基于数字孪生的可视化大屏软件系统",
+    "level1": "城市事件可视化",
+    "category": "自动驾驶巡检车辆监管（功能改造）",
+    "group": "事件预警（事件数量、告警时间、告警地点、告警类型、取证、车牌号）",
+    "feature": "车端IP修改"
+  },
+  {
+    "sourceRow": 657,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "基于数字孪生的可视化大屏软件系统",
+    "level1": "城市事件可视化",
+    "category": "自动驾驶巡检车辆监管（功能改造）",
+    "group": "处理流程监控",
+    "feature": "车端IP修改"
+  },
+  {
+    "sourceRow": 658,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "基于数字孪生的可视化大屏软件系统",
+    "level1": "城市事件可视化",
+    "category": "自动驾驶巡检车辆监管（功能改造）",
+    "group": "分析研判",
+    "feature": "车端IP修改"
+  },
+  {
+    "sourceRow": 659,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "基于数字孪生的可视化大屏软件系统",
+    "level1": "城市事件可视化",
+    "category": "自动驾驶巡检车辆监管（功能改造）",
+    "group": "事件热力图",
+    "feature": "车端IP修改"
+  },
+  {
+    "sourceRow": 660,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "基于数字孪生的可视化大屏软件系统",
+    "level1": "城市事件可视化",
+    "category": "自动驾驶巡检车辆监管（功能改造）",
+    "group": "指挥结果",
+    "feature": "车端IP修改"
+  },
+  {
+    "sourceRow": 661,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "基于数字孪生的可视化大屏软件系统",
+    "level1": "出行服务可视化",
+    "category": "自动驾驶巡检车辆监管（功能改造）",
+    "group": "车辆信息统计",
+    "feature": "车端IP修改"
+  },
+  {
+    "sourceRow": 662,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "基于数字孪生的可视化大屏软件系统",
+    "level1": "出行服务可视化",
+    "category": "自动驾驶巡检车辆监管（功能改造）",
+    "group": "自动驾驶公交当日运营数据（订单总数、订单时间、订单起终点、订单状态）",
+    "feature": "车端IP修改"
+  },
+  {
+    "sourceRow": 663,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "基于数字孪生的可视化大屏软件系统",
+    "level1": "出行服务可视化",
+    "category": "自动驾驶巡检车辆监管（功能改造）",
+    "group": "自动驾驶公交用户反馈",
+    "feature": "车端IP修改"
+  },
+  {
+    "sourceRow": 664,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "基于数字孪生的可视化大屏软件系统",
+    "level1": "出行服务可视化",
+    "category": "自动驾驶巡检车辆监管（功能改造）",
+    "group": "自动驾驶公交运营数据统计（发车班次、订单趋势、运营里程）",
+    "feature": "车端IP修改"
+  },
+  {
+    "sourceRow": 665,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "基于数字孪生的可视化大屏软件系统",
+    "level1": "出行服务可视化",
+    "category": "自动驾驶巡检车辆监管（功能改造）",
+    "group": "智慧运力保障",
+    "feature": "车端IP修改"
+  },
+  {
+    "sourceRow": 666,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "基于数字孪生的可视化大屏软件系统",
+    "level1": "出行服务可视化",
+    "category": "自动驾驶巡检车辆监管（功能改造）",
+    "group": "智慧出行研判（累计订单量）",
+    "feature": "车端IP修改"
+  },
+  {
+    "sourceRow": 667,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "基于数字孪生的可视化大屏软件系统",
+    "level1": "出行服务可视化",
+    "category": "自动驾驶巡检车辆监管（功能改造）",
+    "group": "呼单热点（热门呼单站台、热门预约线路）",
+    "feature": "车端IP修改"
+  },
+  {
+    "sourceRow": 668,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "基于数字孪生的可视化大屏软件系统",
+    "level1": "出行服务可视化",
+    "category": "自动驾驶巡检车辆监管（功能改造）",
+    "group": "热力图",
+    "feature": "车端IP修改"
+  },
+  {
+    "sourceRow": 669,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "基于数字孪生的可视化大屏软件系统",
+    "level1": "出行服务可视化",
+    "category": "自动驾驶巡检车辆监管（功能改造）",
+    "group": "运营数据统计",
+    "feature": "车端IP修改"
+  },
+  {
+    "sourceRow": 670,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "基于数字孪生的可视化大屏软件系统",
+    "level1": "交通运行系统可视化",
+    "category": "自动驾驶巡检车辆监管（功能改造）",
+    "group": "城市交通",
+    "feature": "车端IP修改"
+  },
+  {
+    "sourceRow": 671,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "基于数字孪生的可视化大屏软件系统",
+    "level1": "交通运行系统可视化",
+    "category": "自动驾驶巡检车辆监管（功能改造）",
+    "group": "缓堵效果（拥堵指数、行驶速度）",
+    "feature": "车端IP修改"
+  },
+  {
+    "sourceRow": 672,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "基于数字孪生的可视化大屏软件系统",
+    "level1": "交通运行系统可视化",
+    "category": "自动驾驶巡检车辆监管（功能改造）",
+    "group": "优化效果（优化次数、信号道路拥堵延误统计、车均延误对比）",
+    "feature": "车端IP修改"
+  },
+  {
+    "sourceRow": 673,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "基于数字孪生的可视化大屏软件系统",
+    "level1": "交通运行系统可视化",
+    "category": "自动驾驶巡检车辆监管（功能改造）",
+    "group": "实时状态（路口排名、道路排名、实时优化播报）",
+    "feature": "车端IP修改"
+  },
+  {
+    "sourceRow": 674,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "基于数字孪生的可视化大屏软件系统",
+    "level1": "业务管理系统",
+    "category": "自动驾驶巡检车辆监管（功能改造）",
+    "group": "预警事件管理",
+    "feature": "预警时间新增和配置"
+  },
+  {
+    "sourceRow": 675,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "基于数字孪生的可视化大屏软件系统",
+    "level1": "业务管理系统",
+    "category": "自动驾驶巡检车辆监管（功能改造）",
+    "group": "预警事件管理",
+    "feature": "预警事件查看"
+  },
+  {
+    "sourceRow": 676,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "基于数字孪生的可视化大屏软件系统",
+    "level1": "业务管理系统",
+    "category": "自动驾驶巡检车辆监管（功能改造）",
+    "group": "预警事件管理",
+    "feature": "预警事件编辑"
+  },
+  {
+    "sourceRow": 677,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "基于数字孪生的可视化大屏软件系统",
+    "level1": "业务管理系统",
+    "category": "自动驾驶巡检车辆监管（功能改造）",
+    "group": "预警事件管理",
+    "feature": "预警事件删除"
+  },
+  {
+    "sourceRow": 678,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "基于数字孪生的可视化大屏软件系统",
+    "level1": "业务管理系统",
+    "category": "自动驾驶巡检车辆监管（功能改造）",
+    "group": "预警事件记录",
+    "feature": "预警记录查看"
+  },
+  {
+    "sourceRow": 679,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "基于数字孪生的可视化大屏软件系统",
+    "level1": "业务管理系统",
+    "category": "自动驾驶巡检车辆监管（功能改造）",
+    "group": "预警事件记录",
+    "feature": "事件处理"
+  },
+  {
+    "sourceRow": 680,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "基于数字孪生的可视化大屏软件系统",
+    "level1": "业务管理系统",
+    "category": "自动驾驶巡检车辆监管（功能改造）",
+    "group": "预警事件记录",
+    "feature": "事件下发"
+  },
+  {
+    "sourceRow": 681,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "基于数字孪生的可视化大屏软件系统",
+    "level1": "业务管理系统",
+    "category": "自动驾驶巡检车辆监管（功能改造）",
+    "group": "预警事件记录",
+    "feature": "事件跟踪/回溯"
+  },
+  {
+    "sourceRow": 682,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "基于数字孪生的可视化大屏软件系统",
+    "level1": "业务管理系统",
+    "category": "自动驾驶巡检车辆监管（功能改造）",
+    "group": "统计分析",
+    "feature": "数据总览"
+  },
+  {
+    "sourceRow": 683,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "基于数字孪生的可视化大屏软件系统",
+    "level1": "业务管理系统",
+    "category": "自动驾驶巡检车辆监管（功能改造）",
+    "group": "统计分析",
+    "feature": "决策研判"
+  },
+  {
+    "sourceRow": 684,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "基于数字孪生的可视化大屏软件系统",
+    "level1": "定制化设计开发工作",
+    "category": "自动驾驶巡检车辆监管（功能改造）",
+    "group": "UI界面设计",
+    "feature": "决策研判"
+  },
+  {
+    "sourceRow": 685,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "基于数字孪生的可视化大屏软件系统",
+    "level1": "定制化设计开发工作",
+    "category": "自动驾驶巡检车辆监管（功能改造）",
+    "group": "定制化功能模块规划",
+    "feature": "决策研判"
+  },
+  {
+    "sourceRow": 686,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "车城网自动驾驶评测系统",
+    "level1": "自动驾驶车辆在环仿真系统",
+    "category": "测试管理",
+    "group": "主车管理",
+    "feature": "待测车型管理"
+  },
+  {
+    "sourceRow": 687,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "车城网自动驾驶评测系统",
+    "level1": "自动驾驶车辆在环仿真系统",
+    "category": "测试管理",
+    "group": "主车管理",
+    "feature": "空间管理"
+  },
+  {
+    "sourceRow": 688,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "车城网自动驾驶评测系统",
+    "level1": "自动驾驶车辆在环仿真系统",
+    "category": "测试管理",
+    "group": "主车管理",
+    "feature": "主车内容管理（主车详情）"
+  },
+  {
+    "sourceRow": 689,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "车城网自动驾驶评测系统",
+    "level1": "自动驾驶车辆在环仿真系统",
+    "category": "测试管理",
+    "group": "主车管理",
+    "feature": "主车信息管理（主车尺寸管理）"
+  },
+  {
+    "sourceRow": 690,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "车城网自动驾驶评测系统",
+    "level1": "自动驾驶车辆在环仿真系统",
+    "category": "测试管理",
+    "group": "主车管理",
+    "feature": "主车信息查看（车辆详情）"
+  },
+  {
+    "sourceRow": 691,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "车城网自动驾驶评测系统",
+    "level1": "自动驾驶车辆在环仿真系统",
+    "category": "测试管理",
+    "group": "镜像仓库",
+    "feature": "镜像存储（镜像管理）"
+  },
+  {
+    "sourceRow": 692,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "车城网自动驾驶评测系统",
+    "level1": "自动驾驶车辆在环仿真系统",
+    "category": "测试管理",
+    "group": "镜像仓库",
+    "feature": "镜像版本管理"
+  },
+  {
+    "sourceRow": 693,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "车城网自动驾驶评测系统",
+    "level1": "自动驾驶车辆在环仿真系统",
+    "category": "测试管理",
+    "group": "SOP流程管理",
+    "feature": "研发流程管理"
+  },
+  {
+    "sourceRow": 694,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "车城网自动驾驶评测系统",
+    "level1": "自动驾驶车辆在环仿真系统",
+    "category": "测试管理",
+    "group": "SOP流程管理",
+    "feature": "车型管理"
+  },
+  {
+    "sourceRow": 695,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "车城网自动驾驶评测系统",
+    "level1": "自动驾驶车辆在环仿真系统",
+    "category": "测试管理",
+    "group": "车辆动力学模型",
+    "feature": "控制输入管理（动力学模型）"
+  },
+  {
+    "sourceRow": 696,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "车城网自动驾驶评测系统",
+    "level1": "自动驾驶车辆在环仿真系统",
+    "category": "测试管理",
+    "group": "车辆动力学模型",
+    "feature": "Perfect control（Planning测试）"
+  },
+  {
+    "sourceRow": 697,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "车城网自动驾驶评测系统",
+    "level1": "自动驾驶车辆在环仿真系统",
+    "category": "测试管理",
+    "group": "车辆动力学模型",
+    "feature": "PNC control（PNC测试）"
+  },
+  {
+    "sourceRow": 698,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "车城网自动驾驶评测系统",
+    "level1": "自动驾驶车辆在环仿真系统",
+    "category": "测试管理",
+    "group": "测试组管理",
+    "feature": "测试团队管理"
+  },
+  {
+    "sourceRow": 699,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "车城网自动驾驶评测系统",
+    "level1": "自动驾驶车辆在环仿真系统",
+    "category": "测试管理",
+    "group": "测试组管理",
+    "feature": "分级管理（测试组长/测试组员）"
+  },
+  {
+    "sourceRow": 700,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "车城网自动驾驶评测系统",
+    "level1": "自动驾驶车辆在环仿真系统",
+    "category": "测试管理",
+    "group": "配额管理",
+    "feature": "限额分配"
+  },
+  {
+    "sourceRow": 701,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "车城网自动驾驶评测系统",
+    "level1": "自动驾驶车辆在环仿真系统",
+    "category": "测试管理",
+    "group": "配额管理",
+    "feature": "车辆优先级（作业优先级）"
+  },
+  {
+    "sourceRow": 702,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "车城网自动驾驶评测系统",
+    "level1": "自动驾驶车辆在环仿真系统",
+    "category": "测试中心",
+    "group": "测试计划",
+    "feature": "测试对象（测试计划）"
+  },
+  {
+    "sourceRow": 703,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "车城网自动驾驶评测系统",
+    "level1": "自动驾驶车辆在环仿真系统",
+    "category": "测试中心",
+    "group": "测试计划",
+    "feature": "测试范围（场景选择）"
+  },
+  {
+    "sourceRow": 704,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "车城网自动驾驶评测系统",
+    "level1": "自动驾驶车辆在环仿真系统",
+    "category": "测试中心",
+    "group": "测试计划",
+    "feature": "测试方法（可选跑法）"
+  },
+  {
+    "sourceRow": 705,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "车城网自动驾驶评测系统",
+    "level1": "自动驾驶车辆在环仿真系统",
+    "category": "测试中心",
+    "group": "测试计划",
+    "feature": "测试进度（作业状态）"
+  },
+  {
+    "sourceRow": 706,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "车城网自动驾驶评测系统",
+    "level1": "自动驾驶车辆在环仿真系统",
+    "category": "测试中心",
+    "group": "测试计划",
+    "feature": "测试结果（已完成）"
+  },
+  {
+    "sourceRow": 707,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "车城网自动驾驶评测系统",
+    "level1": "自动驾驶车辆在环仿真系统",
+    "category": "测试中心",
+    "group": "自动化测试任务",
+    "feature": "自动触发（自动化接口触发）"
+  },
+  {
+    "sourceRow": 708,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "车城网自动驾驶评测系统",
+    "level1": "自动驾驶车辆在环仿真系统",
+    "category": "测试中心",
+    "group": "自动化测试任务",
+    "feature": "手动触发（发起测试任务）"
+  },
+  {
+    "sourceRow": 709,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "车城网自动驾驶评测系统",
+    "level1": "自动驾驶车辆在环仿真系统",
+    "category": "测试中心",
+    "group": "自动化测试任务",
+    "feature": "手动重测任务"
+  },
+  {
+    "sourceRow": 710,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "车城网自动驾驶评测系统",
+    "level1": "自动驾驶车辆在环仿真系统",
+    "category": "测试中心",
+    "group": "自动化测试任务",
+    "feature": "手动发起测试任务"
+  },
+  {
+    "sourceRow": 711,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "车城网自动驾驶评测系统",
+    "level1": "自动驾驶车辆在环仿真系统",
+    "category": "测试中心",
+    "group": "自动化测试任务",
+    "feature": "定期触发"
+  },
+  {
+    "sourceRow": 712,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "车城网自动驾驶评测系统",
+    "level1": "自动驾驶车辆在环仿真系统",
+    "category": "测试中心",
+    "group": "自动化测试任务",
+    "feature": "接口触发"
+  },
+  {
+    "sourceRow": 713,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "车城网自动驾驶评测系统",
+    "level1": "自动驾驶车辆在环仿真系统",
+    "category": "测试中心",
+    "group": "自动化测试任务",
+    "feature": "规则支持"
+  },
+  {
+    "sourceRow": 714,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "车城网自动驾驶评测系统",
+    "level1": "自动驾驶车辆在环仿真系统",
+    "category": "测试中心",
+    "group": "测试报告管理",
+    "feature": "任务检索"
+  },
+  {
+    "sourceRow": 715,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "车城网自动驾驶评测系统",
+    "level1": "自动驾驶车辆在环仿真系统",
+    "category": "测试中心",
+    "group": "测试报告管理",
+    "feature": "任务监控"
+  },
+  {
+    "sourceRow": 716,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "车城网自动驾驶评测系统",
+    "level1": "自动驾驶车辆在环仿真系统",
+    "category": "测试中心",
+    "group": "测试报告管理",
+    "feature": "任务终止&续跑"
+  },
+  {
+    "sourceRow": 717,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "车城网自动驾驶评测系统",
+    "level1": "自动驾驶车辆在环仿真系统",
+    "category": "测试中心",
+    "group": "测试报告管理",
+    "feature": "任务重测"
+  },
+  {
+    "sourceRow": 718,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "车城网自动驾驶评测系统",
+    "level1": "自动驾驶车辆在环仿真系统",
+    "category": "测试中心",
+    "group": "测试报告管理",
+    "feature": "失败定位机制"
+  },
+  {
+    "sourceRow": 719,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "车城网自动驾驶评测系统",
+    "level1": "自动驾驶车辆在环仿真系统",
+    "category": "测试中心",
+    "group": "测试报告管理",
+    "feature": "任务优先级"
+  },
+  {
+    "sourceRow": 720,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "车城网自动驾驶评测系统",
+    "level1": "自动驾驶车辆在环仿真系统",
+    "category": "测试中心",
+    "group": "测试报告管理",
+    "feature": "超额排队机制"
+  },
+  {
+    "sourceRow": 721,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "车城网自动驾驶评测系统",
+    "level1": "自动驾驶车辆在环仿真系统",
+    "category": "测试中心",
+    "group": "测试报告管理",
+    "feature": "报告导出"
+  },
+  {
+    "sourceRow": 722,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "车城网自动驾驶评测系统",
+    "level1": "自动驾驶车辆在环仿真系统",
+    "category": "测试中心",
+    "group": "测试报告管理",
+    "feature": "度量结果管理"
+  },
+  {
+    "sourceRow": 723,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "车城网自动驾驶评测系统",
+    "level1": "自动驾驶车辆在环仿真系统",
+    "category": "测试中心",
+    "group": "测试报告管理",
+    "feature": "故障反馈"
+  },
+  {
+    "sourceRow": 724,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "车城网自动驾驶评测系统",
+    "level1": "自动驾驶车辆在环仿真系统",
+    "category": "测试中心",
+    "group": "测试报告管理",
+    "feature": "任务统计"
+  },
+  {
+    "sourceRow": 725,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "车城网自动驾驶评测系统",
+    "level1": "自动驾驶车辆在环仿真系统",
+    "category": "测试中心",
+    "group": "测试报告管理",
+    "feature": "任务比对"
+  },
+  {
+    "sourceRow": 726,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "车城网自动驾驶评测系统",
+    "level1": "自动驾驶车辆在环仿真系统",
+    "category": "测试中心",
+    "group": "测试报告管理",
+    "feature": "日志"
+  },
+  {
+    "sourceRow": 727,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "车城网自动驾驶评测系统",
+    "level1": "自动驾驶车辆在环仿真系统",
+    "category": "测试中心",
+    "group": "测试报告管理",
+    "feature": "日志"
+  },
+  {
+    "sourceRow": 728,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "车城网自动驾驶评测系统",
+    "level1": "自动驾驶车辆在环仿真系统",
+    "category": "测试评价与场景挖掘",
+    "group": "Tag算子库",
+    "feature": "日志"
+  },
+  {
+    "sourceRow": 729,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "车城网自动驾驶评测系统",
+    "level1": "自动驾驶车辆在环仿真系统",
+    "category": "测试评价与场景挖掘",
+    "group": "Tag算子库",
+    "feature": "日志"
+  },
+  {
+    "sourceRow": 730,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "车城网自动驾驶评测系统",
+    "level1": "自动驾驶车辆在环仿真系统",
+    "category": "测试评价与场景挖掘",
+    "group": "Tag算子库",
+    "feature": "日志"
+  },
+  {
+    "sourceRow": 731,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "车城网自动驾驶评测系统",
+    "level1": "自动驾驶车辆在环仿真系统",
+    "category": "测试评价与场景挖掘",
+    "group": "Tag算子库",
+    "feature": "日志"
+  },
+  {
+    "sourceRow": 732,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "车城网自动驾驶评测系统",
+    "level1": "自动驾驶车辆在环仿真系统",
+    "category": "测试评价与场景挖掘",
+    "group": "Tag算子库",
+    "feature": "日志"
+  },
+  {
+    "sourceRow": 733,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "车城网自动驾驶评测系统",
+    "level1": "自动驾驶车辆在环仿真系统",
+    "category": "测试评价与场景挖掘",
+    "group": "Tag算子库",
+    "feature": "日志"
+  },
+  {
+    "sourceRow": 734,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "车城网自动驾驶评测系统",
+    "level1": "自动驾驶车辆在环仿真系统",
+    "category": "测试评价与场景挖掘",
+    "group": "Tag算子库",
+    "feature": "日志"
+  },
+  {
+    "sourceRow": 735,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "车城网自动驾驶评测系统",
+    "level1": "自动驾驶车辆在环仿真系统",
+    "category": "测试评价与场景挖掘",
+    "group": "挖掘事件库",
+    "feature": "日志"
+  },
+  {
+    "sourceRow": 736,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "车城网自动驾驶评测系统",
+    "level1": "自动驾驶车辆在环仿真系统",
+    "category": "测试评价与场景挖掘",
+    "group": "挖掘事件库",
+    "feature": "日志"
+  },
+  {
+    "sourceRow": 737,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "车城网自动驾驶评测系统",
+    "level1": "自动驾驶车辆在环仿真系统",
+    "category": "测试评价与场景挖掘",
+    "group": "场景挖掘能力建设",
+    "feature": "日志"
+  },
+  {
+    "sourceRow": 738,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "车城网自动驾驶评测系统",
+    "level1": "自动驾驶车辆在环仿真系统",
+    "category": "测试评价与场景挖掘",
+    "group": "场景挖掘能力建设",
+    "feature": "日志"
+  },
+  {
+    "sourceRow": 739,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "车城网自动驾驶评测系统",
+    "level1": "自动驾驶车辆在环仿真系统",
+    "category": "测试评价与场景挖掘",
+    "group": "场景挖掘能力建设",
+    "feature": "日志"
+  },
+  {
+    "sourceRow": 740,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "车城网自动驾驶评测系统",
+    "level1": "自动驾驶车辆在环仿真系统",
+    "category": "测试评价与场景挖掘",
+    "group": "场景挖掘能力建设",
+    "feature": "日志"
+  },
+  {
+    "sourceRow": 741,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "车城网自动驾驶评测系统",
+    "level1": "自动驾驶车辆在环仿真系统",
+    "category": "测试评价与场景挖掘",
+    "group": "交通参与者评价",
+    "feature": "交通碰撞事故分析"
+  },
+  {
+    "sourceRow": 742,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "车城网自动驾驶评测系统",
+    "level1": "自动驾驶车辆在环仿真系统",
+    "category": "测试评价与场景挖掘",
+    "group": "交通参与者评价",
+    "feature": "交通效率评估"
+  },
+  {
+    "sourceRow": 743,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "车城网自动驾驶评测系统",
+    "level1": "自动驾驶车辆在环仿真系统",
+    "category": "测试评价与场景挖掘",
+    "group": "交通参与者评价",
+    "feature": "交通场景挖掘与提取"
+  },
+  {
+    "sourceRow": 744,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "车城网自动驾驶评测系统",
+    "level1": "自动驾驶车辆在环仿真系统",
+    "category": "测试评价与场景挖掘",
+    "group": "交通参与者评价",
+    "feature": "静态交通数据分析"
+  },
+  {
+    "sourceRow": 745,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "车城网自动驾驶评测系统",
+    "level1": "自动驾驶车辆在环仿真系统",
+    "category": "测试评价与场景挖掘",
+    "group": "交通参与者评价",
+    "feature": "动态交通数据分析"
+  },
+  {
+    "sourceRow": 746,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "车城网自动驾驶评测系统",
+    "level1": "自动驾驶车辆在环仿真系统",
+    "category": "测试评价与场景挖掘",
+    "group": "交通参与者评价",
+    "feature": "融合交通数据分析"
+  },
+  {
+    "sourceRow": 747,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "车城网自动驾驶评测系统",
+    "level1": "自动驾驶车辆在环仿真系统",
+    "category": "测试评价与场景挖掘",
+    "group": "交通参与者评价",
+    "feature": "自动驾驶车辆在微观交通事故中的参与度评估"
+  },
+  {
+    "sourceRow": 748,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "车城网自动驾驶评测系统",
+    "level1": "自动驾驶车辆在环仿真系统",
+    "category": "测试评价与场景挖掘",
+    "group": "交通参与者评价",
+    "feature": "自动驾驶车辆在宏观交通效率中的参与度评估"
+  },
+  {
+    "sourceRow": 749,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "车城网自动驾驶评测系统",
+    "level1": "自动驾驶车辆在环仿真系统",
+    "category": "测试评价与场景挖掘",
+    "group": "交通参与者评价",
+    "feature": "自动驾驶车辆在宏观交通效率中的参与度评估"
+  },
+  {
+    "sourceRow": 750,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "车城网自动驾驶评测系统",
+    "level1": "自动驾驶车辆在环仿真系统",
+    "category": "测试评价与场景挖掘",
+    "group": "交通参与者评价",
+    "feature": "自动驾驶车辆在宏观交通效率中的参与度评估"
+  },
+  {
+    "sourceRow": 751,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "车城网自动驾驶评测系统",
+    "level1": "自动驾驶仿真平台",
+    "category": "仿真引擎",
+    "group": "运行模式",
+    "feature": "Worldsim闭环仿真"
+  },
+  {
+    "sourceRow": 752,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "车城网自动驾驶评测系统",
+    "level1": "自动驾驶仿真平台",
+    "category": "仿真引擎",
+    "group": "运行模式",
+    "feature": "Log2world闭环仿真"
+  },
+  {
+    "sourceRow": 753,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "车城网自动驾驶评测系统",
+    "level1": "自动驾驶仿真平台",
+    "category": "仿真引擎",
+    "group": "运行模式",
+    "feature": "Logsim开环仿真"
+  },
+  {
+    "sourceRow": 754,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "车城网自动驾驶评测系统",
+    "level1": "自动驾驶仿真平台",
+    "category": "仿真引擎",
+    "group": "结果分析",
+    "feature": "Logsim开环仿真"
+  },
+  {
+    "sourceRow": 755,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "车城网自动驾驶评测系统",
+    "level1": "自动驾驶仿真平台",
+    "category": "仿真引擎",
+    "group": "结果分析",
+    "feature": "Logsim开环仿真"
+  },
+  {
+    "sourceRow": 756,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "车城网自动驾驶评测系统",
+    "level1": "自动驾驶仿真平台",
+    "category": "仿真引擎",
+    "group": "结果分析",
+    "feature": "Logsim开环仿真"
+  },
+  {
+    "sourceRow": 757,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "车城网自动驾驶评测系统",
+    "level1": "自动驾驶仿真平台",
+    "category": "仿真任务管理",
+    "group": "作业调度管理",
+    "feature": "Logsim开环仿真"
+  },
+  {
+    "sourceRow": 758,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "车城网自动驾驶评测系统",
+    "level1": "自动驾驶仿真平台",
+    "category": "仿真任务管理",
+    "group": "作业调度管理",
+    "feature": "Logsim开环仿真"
+  },
+  {
+    "sourceRow": 759,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "车城网自动驾驶评测系统",
+    "level1": "自动驾驶仿真平台",
+    "category": "仿真任务管理",
+    "group": "作业调度管理",
+    "feature": "仿真模式选择"
+  },
+  {
+    "sourceRow": 760,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "车城网自动驾驶评测系统",
+    "level1": "自动驾驶仿真平台",
+    "category": "仿真任务管理",
+    "group": "作业调度管理",
+    "feature": "仿真器状态"
+  },
+  {
+    "sourceRow": 761,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "车城网自动驾驶评测系统",
+    "level1": "自动驾驶仿真平台",
+    "category": "仿真任务管理",
+    "group": "报告管理单元",
+    "feature": "仿真器状态"
+  },
+  {
+    "sourceRow": 762,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "车城网自动驾驶评测系统",
+    "level1": "自动驾驶仿真平台",
+    "category": "仿真任务管理",
+    "group": "报告管理单元",
+    "feature": "仿真器状态"
+  },
+  {
+    "sourceRow": 763,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "车城网自动驾驶评测系统",
+    "level1": "自动驾驶仿真平台",
+    "category": "仿真任务管理",
+    "group": "报告管理单元",
+    "feature": "仿真器状态"
+  },
+  {
+    "sourceRow": 764,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "车城网自动驾驶评测系统",
+    "level1": "自动驾驶仿真平台",
+    "category": "仿真任务管理",
+    "group": "任务回放单元",
+    "feature": "仿真器状态"
+  },
+  {
+    "sourceRow": 765,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "车城网自动驾驶评测系统",
+    "level1": "自动驾驶仿真平台",
+    "category": "仿真任务管理",
+    "group": "任务回放单元",
+    "feature": "仿真器状态"
+  },
+  {
+    "sourceRow": 766,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "车城网自动驾驶评测系统",
+    "level1": "自动驾驶仿真平台",
+    "category": "仿真任务管理",
+    "group": "任务回放单元",
+    "feature": "仿真器状态"
+  },
+  {
+    "sourceRow": 767,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "车城网自动驾驶评测系统",
+    "level1": "自动驾驶仿真平台",
+    "category": "仿真任务管理",
+    "group": "任务对比单元",
+    "feature": "仿真器状态"
+  },
+  {
+    "sourceRow": 768,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "车城网自动驾驶评测系统",
+    "level1": "自动驾驶仿真平台",
+    "category": "仿真任务管理",
+    "group": "任务对比单元",
+    "feature": "仿真器状态"
+  },
+  {
+    "sourceRow": 769,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "车城网自动驾驶评测系统",
+    "level1": "场景管理",
+    "category": "场景库",
+    "group": "场景库",
+    "feature": "仿真器状态"
+  },
+  {
+    "sourceRow": 770,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "车城网自动驾驶评测系统",
+    "level1": "场景管理",
+    "category": "场景库",
+    "group": "场景库",
+    "feature": "仿真器状态"
+  },
+  {
+    "sourceRow": 771,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "车城网自动驾驶评测系统",
+    "level1": "场景管理",
+    "category": "场景库",
+    "group": "场景库",
+    "feature": "仿真器状态"
+  },
+  {
+    "sourceRow": 772,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "车城网自动驾驶评测系统",
+    "level1": "场景管理",
+    "category": "场景编辑器",
+    "group": "主车基本参数",
+    "feature": "仿真器状态"
+  },
+  {
+    "sourceRow": 773,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "车城网自动驾驶评测系统",
+    "level1": "场景管理",
+    "category": "场景编辑器",
+    "group": "交通元素模型",
+    "feature": "仿真器状态"
+  },
+  {
+    "sourceRow": 774,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "车城网自动驾驶评测系统",
+    "level1": "场景管理",
+    "category": "场景编辑器",
+    "group": "场景泛化Fuzzing",
+    "feature": "仿真器状态"
+  },
+  {
+    "sourceRow": 775,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "车城网自动驾驶评测系统",
+    "level1": "场景管理",
+    "category": "场景编辑器",
+    "group": "地图区域和版本",
+    "feature": "仿真器状态"
+  },
+  {
+    "sourceRow": 776,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "车城网自动驾驶评测系统",
+    "level1": "场景管理",
+    "category": "场景编辑器",
+    "group": "节点编辑器",
+    "feature": "仿真器状态"
+  },
+  {
+    "sourceRow": 777,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "车城网自动驾驶评测系统",
+    "level1": "场景管理",
+    "category": "场景编辑器",
+    "group": "节点编辑器",
+    "feature": "仿真器状态"
+  },
+  {
+    "sourceRow": 778,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "车城网自动驾驶评测系统",
+    "level1": "场景管理",
+    "category": "场景编辑器",
+    "group": "节点编辑器",
+    "feature": "仿真器状态"
+  },
+  {
+    "sourceRow": 779,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "车城网自动驾驶评测系统",
+    "level1": "场景管理",
+    "category": "场景编辑器",
+    "group": "节点编辑器",
+    "feature": "仿真器状态"
+  },
+  {
+    "sourceRow": 780,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "车城网自动驾驶评测系统",
+    "level1": "场景管理",
+    "category": "场景编辑器",
+    "group": "节点编辑器",
+    "feature": "仿真器状态"
+  },
+  {
+    "sourceRow": 781,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "车城网自动驾驶评测系统",
+    "level1": "场景管理",
+    "category": "场景编辑器",
+    "group": "基本触发类型",
+    "feature": "仿真器状态"
+  },
+  {
+    "sourceRow": 782,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "车城网自动驾驶评测系统",
+    "level1": "场景管理",
+    "category": "场景编辑器",
+    "group": "基本触发类型",
+    "feature": "仿真器状态"
+  },
+  {
+    "sourceRow": 783,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "车城网自动驾驶评测系统",
+    "level1": "场景管理",
+    "category": "场景编辑器",
+    "group": "基本触发类型",
+    "feature": "仿真器状态"
+  },
+  {
+    "sourceRow": 784,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "车城网自动驾驶评测系统",
+    "level1": "场景管理",
+    "category": "场景编辑器",
+    "group": "基本触发类型",
+    "feature": "仿真器状态"
+  },
+  {
+    "sourceRow": 785,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "车城网自动驾驶评测系统",
+    "level1": "场景管理",
+    "category": "场景编辑器",
+    "group": "基本触发类型",
+    "feature": "仿真器状态"
+  },
+  {
+    "sourceRow": 786,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "车城网自动驾驶评测系统",
+    "level1": "场景管理",
+    "category": "场景编辑器",
+    "group": "基本触发类型",
+    "feature": "仿真器状态"
+  },
+  {
+    "sourceRow": 787,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "车城网自动驾驶评测系统",
+    "level1": "场景管理",
+    "category": "场景编辑器",
+    "group": "基本触发类型",
+    "feature": "仿真器状态"
+  },
+  {
+    "sourceRow": 788,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "车城网自动驾驶评测系统",
+    "level1": "场景管理",
+    "category": "场景编辑器",
+    "group": "基本触发类型",
+    "feature": "仿真器状态"
+  },
+  {
+    "sourceRow": 789,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "车城网自动驾驶评测系统",
+    "level1": "场景管理",
+    "category": "场景编辑器",
+    "group": "动作",
+    "feature": "仿真器状态"
+  },
+  {
+    "sourceRow": 790,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "车城网自动驾驶评测系统",
+    "level1": "场景管理",
+    "category": "场景编辑器",
+    "group": "动作",
+    "feature": "仿真器状态"
+  },
+  {
+    "sourceRow": 791,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "车城网自动驾驶评测系统",
+    "level1": "场景管理",
+    "category": "场景编辑器",
+    "group": "动作",
+    "feature": "仿真器状态"
+  },
+  {
+    "sourceRow": 792,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "车城网自动驾驶评测系统",
+    "level1": "场景管理",
+    "category": "场景编辑器",
+    "group": "动作",
+    "feature": "仿真器状态"
+  },
+  {
+    "sourceRow": 793,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "车城网自动驾驶评测系统",
+    "level1": "场景管理",
+    "category": "场景编辑器",
+    "group": "目标物触发条件",
+    "feature": "仿真器状态"
+  },
+  {
+    "sourceRow": 794,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "车城网自动驾驶评测系统",
+    "level1": "场景管理",
+    "category": "场景编辑器",
+    "group": "目标物触发条件",
+    "feature": "仿真器状态"
+  },
+  {
+    "sourceRow": 795,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "车城网自动驾驶评测系统",
+    "level1": "场景管理",
+    "category": "场景编辑器",
+    "group": "目标物触发条件",
+    "feature": "仿真器状态"
+  },
+  {
+    "sourceRow": 796,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "车城网自动驾驶评测系统",
+    "level1": "场景管理",
+    "category": "场景编辑器",
+    "group": "目标物触发条件",
+    "feature": "仿真器状态"
+  },
+  {
+    "sourceRow": 797,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "车城网自动驾驶评测系统",
+    "level1": "场景管理",
+    "category": "场景编辑器",
+    "group": "目标物触发条件",
+    "feature": "仿真器状态"
+  },
+  {
+    "sourceRow": 798,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "车城网自动驾驶评测系统",
+    "level1": "场景管理",
+    "category": "场景编辑器",
+    "group": "目标物触发条件",
+    "feature": "仿真器状态"
+  },
+  {
+    "sourceRow": 799,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "车城网自动驾驶评测系统",
+    "level1": "场景管理",
+    "category": "场景编辑器",
+    "group": "目标物触发条件",
+    "feature": "仿真器状态"
+  },
+  {
+    "sourceRow": 800,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "车城网自动驾驶评测系统",
+    "level1": "场景管理",
+    "category": "场景编辑器",
+    "group": "目标物触发条件",
+    "feature": "仿真器状态"
+  },
+  {
+    "sourceRow": 801,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "车城网自动驾驶评测系统",
+    "level1": "场景管理",
+    "category": "场景编辑器",
+    "group": "目标物动作",
+    "feature": "仿真器状态"
+  },
+  {
+    "sourceRow": 802,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "车城网自动驾驶评测系统",
+    "level1": "场景管理",
+    "category": "场景编辑器",
+    "group": "目标物动作",
+    "feature": "仿真器状态"
+  },
+  {
+    "sourceRow": 803,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "车城网自动驾驶评测系统",
+    "level1": "测试评价体系",
+    "category": "整车指标",
+    "group": "安全性",
+    "feature": "仿真器状态"
+  },
+  {
+    "sourceRow": 804,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "车城网自动驾驶评测系统",
+    "level1": "测试评价体系",
+    "category": "整车指标",
+    "group": "舒适性",
+    "feature": "仿真器状态"
+  },
+  {
+    "sourceRow": 805,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "车城网自动驾驶评测系统",
+    "level1": "测试评价体系",
+    "category": "整车指标",
+    "group": "合规性",
+    "feature": "仿真器状态"
+  },
+  {
+    "sourceRow": 806,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "车城网自动驾驶评测系统",
+    "level1": "测试评价体系",
+    "category": "整车指标",
+    "group": "通行效率",
+    "feature": "仿真器状态"
+  },
+  {
+    "sourceRow": 807,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "车城网自动驾驶评测系统",
+    "level1": "测试评价体系",
+    "category": "特征场景",
+    "group": "变道表现",
+    "feature": "仿真器状态"
+  },
+  {
+    "sourceRow": 808,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "车城网自动驾驶评测系统",
+    "level1": "测试评价体系",
+    "category": "特征场景",
+    "group": "跟车表现",
+    "feature": "仿真器状态"
+  },
+  {
+    "sourceRow": 809,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "车城网自动驾驶评测系统",
+    "level1": "测试评价体系",
+    "category": "特征场景",
+    "group": "急刹表现",
+    "feature": "仿真器状态"
+  },
+  {
+    "sourceRow": 810,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "车城网自动驾驶评测系统",
+    "level1": "测试评价体系",
+    "category": "特征场景",
+    "group": "泊车表现",
+    "feature": "仿真器状态"
+  },
+  {
+    "sourceRow": 811,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "车城协同精细化管控应用",
+    "level1": "城域信息下发服务",
+    "category": "特征场景",
+    "group": "危险行为",
+    "feature": "仿真器状态"
+  },
+  {
+    "sourceRow": 812,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "车城协同精细化管控应用",
+    "level1": "城域信息下发服务",
+    "category": "特征场景",
+    "group": "危险行为",
+    "feature": "仿真器状态"
+  },
+  {
+    "sourceRow": 813,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "车城协同精细化管控应用",
+    "level1": "城域信息下发服务",
+    "category": "特征场景",
+    "group": "危险行为",
+    "feature": "仿真器状态"
+  },
+  {
+    "sourceRow": 814,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "车城协同精细化管控应用",
+    "level1": "城域信息下发服务",
+    "category": "特征场景",
+    "group": "危险行为",
+    "feature": "仿真器状态"
+  },
+  {
+    "sourceRow": 815,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "车城协同精细化管控应用",
+    "level1": "城域信息下发服务",
+    "category": "特征场景",
+    "group": "危险行为",
+    "feature": "仿真器状态"
+  },
+  {
+    "sourceRow": 816,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "车城协同精细化管控应用",
+    "level1": "城域信息下发服务",
+    "category": "特征场景",
+    "group": "危险行为",
+    "feature": "仿真器状态"
+  },
+  {
+    "sourceRow": 817,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "车城协同精细化管控应用",
+    "level1": "城域信息下发服务",
+    "category": "特征场景",
+    "group": "危险行为",
+    "feature": "仿真器状态"
+  },
+  {
+    "sourceRow": 818,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "车城协同精细化管控应用",
+    "level1": "城域信息下发服务",
+    "category": "特征场景",
+    "group": "危险行为",
+    "feature": "仿真器状态"
+  },
+  {
+    "sourceRow": 819,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "车城协同精细化管控应用",
+    "level1": "城域信息下发服务",
+    "category": "特征场景",
+    "group": "道路状态",
+    "feature": "仿真器状态"
+  },
+  {
+    "sourceRow": 820,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "车城协同精细化管控应用",
+    "level1": "城域信息下发服务",
+    "category": "特征场景",
+    "group": "道路状态",
+    "feature": "仿真器状态"
+  },
+  {
+    "sourceRow": 821,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "车城协同精细化管控应用",
+    "level1": "城域信息下发服务",
+    "category": "特征场景",
+    "group": "道路状态",
+    "feature": "仿真器状态"
+  },
+  {
+    "sourceRow": 822,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "车城协同精细化管控应用",
+    "level1": "车基城域感知服务",
+    "category": "特征场景",
+    "group": "应用场景打造",
+    "feature": "仿真器状态"
+  },
+  {
+    "sourceRow": 823,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "车城协同精细化管控应用",
+    "level1": "车基城域感知服务",
+    "category": "特征场景",
+    "group": "基础功能界面",
+    "feature": "仿真器状态"
+  },
+  {
+    "sourceRow": 824,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "车城协同精细化管控应用",
+    "level1": "车基城域感知服务",
+    "category": "特征场景",
+    "group": "文明出行",
+    "feature": "仿真器状态"
+  },
+  {
+    "sourceRow": 825,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "车城协同精细化管控应用",
+    "level1": "车基城域感知服务",
+    "category": "特征场景",
+    "group": "文明出行",
+    "feature": "仿真器状态"
+  },
+  {
+    "sourceRow": 826,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "车城协同精细化管控应用",
+    "level1": "车基城域感知服务",
+    "category": "特征场景",
+    "group": "文明出行",
+    "feature": "仿真器状态"
+  },
+  {
+    "sourceRow": 827,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "车城协同精细化管控应用",
+    "level1": "车基城域感知服务",
+    "category": "特征场景",
+    "group": "道路资产(设施故障)",
+    "feature": "仿真器状态"
+  },
+  {
+    "sourceRow": 828,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "车城协同精细化管控应用",
+    "level1": "车基城域感知服务",
+    "category": "特征场景",
+    "group": "道路资产(设施故障)",
+    "feature": "仿真器状态"
+  },
+  {
+    "sourceRow": 829,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "车城协同精细化管控应用",
+    "level1": "车基城域感知服务",
+    "category": "特征场景",
+    "group": "道路资产(设施故障)",
+    "feature": "仿真器状态"
+  },
+  {
+    "sourceRow": 830,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "车城协同精细化管控应用",
+    "level1": "车基城域感知服务",
+    "category": "特征场景",
+    "group": "市容市貌",
+    "feature": "仿真器状态"
+  },
+  {
+    "sourceRow": 831,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "车城协同精细化管控应用",
+    "level1": "车基城域感知服务",
+    "category": "特征场景",
+    "group": "市容市貌",
+    "feature": "仿真器状态"
+  },
+  {
+    "sourceRow": 832,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "车城协同精细化管控应用",
+    "level1": "业务流程构建",
+    "category": "特征场景",
+    "group": "感知环境（文明出行）",
+    "feature": "仿真器状态"
+  },
+  {
+    "sourceRow": 833,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "车城协同精细化管控应用",
+    "level1": "业务流程构建",
+    "category": "特征场景",
+    "group": "对象识别（市容市貌）",
+    "feature": "仿真器状态"
+  },
+  {
+    "sourceRow": 834,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "车城协同精细化管控应用",
+    "level1": "业务流程构建",
+    "category": "特征场景",
+    "group": "异常判断（道路资产）",
+    "feature": "仿真器状态"
+  },
+  {
+    "sourceRow": 835,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "车城协同精细化管控应用",
+    "level1": "业务流程构建",
+    "category": "特征场景",
+    "group": "生成事件（已分发）",
+    "feature": "仿真器状态"
+  },
+  {
+    "sourceRow": 836,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "车城协同精细化管控应用",
+    "level1": "业务流程构建",
+    "category": "特征场景",
+    "group": "审核事件（待审核）",
+    "feature": "仿真器状态"
+  },
+  {
+    "sourceRow": 837,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "车城协同精细化管控应用",
+    "level1": "业务流程构建",
+    "category": "特征场景",
+    "group": "统计分析（协同感知体系）",
+    "feature": "仿真器状态"
+  },
+  {
+    "sourceRow": 838,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "车城协同精细化管控应用",
+    "level1": "业务流程构建",
+    "category": "特征场景",
+    "group": "事件推送（待分发）",
+    "feature": "仿真器状态"
+  },
+  {
+    "sourceRow": 839,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "车城协同精细化管控应用",
+    "level1": "协同感知体系（云端算力分配）",
+    "category": "特征场景",
+    "group": "首页展示",
+    "feature": "仿真器状态"
+  },
+  {
+    "sourceRow": 840,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "车城协同精细化管控应用",
+    "level1": "协同感知体系（云端算力分配）",
+    "category": "特征场景",
+    "group": "事件审核",
+    "feature": "仿真器状态"
+  },
+  {
+    "sourceRow": 841,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "车城协同精细化管控应用",
+    "level1": "协同感知体系（云端算力分配）",
+    "category": "特征场景",
+    "group": "事件审核",
+    "feature": "仿真器状态"
+  },
+  {
+    "sourceRow": 842,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "车城协同精细化管控应用",
+    "level1": "协同感知体系（云端算力分配）",
+    "category": "特征场景",
+    "group": "统计分析",
+    "feature": "仿真器状态"
+  },
+  {
+    "sourceRow": 843,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "车城协同精细化管控应用",
+    "level1": "协同感知体系（云端算力分配）",
+    "category": "特征场景",
+    "group": "用户管理",
+    "feature": "仿真器状态"
+  },
+  {
+    "sourceRow": 844,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "车城协同精细化管控应用",
+    "level1": "自动驾驶巡检车功能改造",
+    "category": "特征场景",
+    "group": "车辆选型",
+    "feature": "仿真器状态"
+  },
+  {
+    "sourceRow": 845,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "车城协同精细化管控应用",
+    "level1": "自动驾驶巡检车功能改造",
+    "category": "特征场景",
+    "group": "实时路况渲染",
+    "feature": "仿真器状态"
+  },
+  {
+    "sourceRow": 846,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "车城协同精细化管控应用",
+    "level1": "自动驾驶巡检车功能改造",
+    "category": "特征场景",
+    "group": "智能算法",
+    "feature": "仿真器状态"
+  },
+  {
+    "sourceRow": 847,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "车城协同精细化管控应用",
+    "level1": "自动驾驶巡检车功能改造",
+    "category": "特征场景",
+    "group": "事件上报统计",
+    "feature": "仿真器状态"
+  },
+  {
+    "sourceRow": 848,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "车城协同精细化管控应用",
+    "level1": "自动驾驶巡检车功能改造",
+    "category": "特征场景",
+    "group": "车载HMI程序定制（HMI app）",
+    "feature": "仿真器状态"
+  },
+  {
+    "sourceRow": 849,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "车城协同精细化管控应用",
+    "level1": "多元运载工具行车特征分析",
+    "category": "特征场景",
+    "group": "智能网联公交车分析（行车特征）",
+    "feature": "仿真器状态"
+  },
+  {
+    "sourceRow": 850,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "车城协同精细化管控应用",
+    "level1": "多元运载工具行车特征分析",
+    "category": "特征场景",
+    "group": "智能网联出租车分析（行车特征）",
+    "feature": "仿真器状态"
+  },
+  {
+    "sourceRow": 851,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "车城协同精细化管控应用",
+    "level1": "新型交通出行方式评估与分析",
+    "category": "特征场景",
+    "group": "营运车辆碰撞分析（事件统计）",
+    "feature": "仿真器状态"
+  },
+  {
+    "sourceRow": 852,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "车城协同精细化管控应用",
+    "level1": "新型交通出行方式评估与分析",
+    "category": "特征场景",
+    "group": "运营里程分析",
+    "feature": "仿真器状态"
+  },
+  {
+    "sourceRow": 853,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "车城协同精细化管控应用",
+    "level1": "新型交通出行方式评估与分析",
+    "category": "特征场景",
+    "group": "运营时长分析",
+    "feature": "仿真器状态"
+  },
+  {
+    "sourceRow": 854,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "车城协同精细化管控应用",
+    "level1": "新型交通出行方式评估与分析",
+    "category": "特征场景",
+    "group": "服务人次分析（服务情况）",
+    "feature": "仿真器状态"
+  },
+  {
+    "sourceRow": 855,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "车城协同精细化管控应用",
+    "level1": "新型交通出行方式评估与分析",
+    "category": "特征场景",
+    "group": "近期变化趋势分析（日周月分析）",
+    "feature": "仿真器状态"
+  },
+  {
+    "sourceRow": 856,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "车城协同精细化管控应用",
+    "level1": "交通状态预测",
+    "category": "特征场景",
+    "group": "流量预测（交通运行路况预测）",
+    "feature": "仿真器状态"
+  },
+  {
+    "sourceRow": 857,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "车城协同精细化管控应用",
+    "level1": "交通状态预测",
+    "category": "特征场景",
+    "group": "事故风险预测（交通风险事故预测）",
+    "feature": "仿真器状态"
+  },
+  {
+    "sourceRow": 858,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "车城协同精细化管控应用",
+    "level1": "单点交叉口信控水平评估",
+    "category": "特征场景",
+    "group": "排队长度（绿信比合理性评分）",
+    "feature": "仿真器状态"
+  },
+  {
+    "sourceRow": 859,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "车城协同精细化管控应用",
+    "level1": "单点交叉口信控水平评估",
+    "category": "特征场景",
+    "group": "绿灯利用率（路灯利用率）",
+    "feature": "仿真器状态"
+  },
+  {
+    "sourceRow": 860,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "车城协同精细化管控应用",
+    "level1": "单点交叉口信控水平评估",
+    "category": "特征场景",
+    "group": "均衡系数",
+    "feature": "仿真器状态"
+  },
+  {
+    "sourceRow": 861,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "车城协同精细化管控应用",
+    "level1": "单点交叉口信控水平评估",
+    "category": "特征场景",
+    "group": "潜力系数",
+    "feature": "仿真器状态"
+  },
+  {
+    "sourceRow": 862,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "车城协同精细化管控应用",
+    "level1": "单点交叉口信控水平评估",
+    "category": "特征场景",
+    "group": "正相关系数（周期合理性评分）",
+    "feature": "仿真器状态"
+  },
+  {
+    "sourceRow": 863,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "车城协同精细化管控应用",
+    "level1": "单点交叉口信控水平评估",
+    "category": "特征场景",
+    "group": "平均排队长度（问题诊断）",
+    "feature": "仿真器状态"
+  },
+  {
+    "sourceRow": 864,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "车城协同精细化管控应用",
+    "level1": "单点交叉口信控水平评估",
+    "category": "特征场景",
+    "group": "平均绿灯利用率（管控评价）",
+    "feature": "仿真器状态"
+  },
+  {
+    "sourceRow": 865,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "车城协同精细化管控应用",
+    "level1": "干线协调交叉口信控水平评估",
+    "category": "特征场景",
+    "group": "交叉口绿灯利用率（管控评价）",
+    "feature": "仿真器状态"
+  },
+  {
+    "sourceRow": 866,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "车城协同精细化管控应用",
+    "level1": "干线协调交叉口信控水平评估",
+    "category": "特征场景",
+    "group": "非协调相位总绿灯利用率（合理性评分）",
+    "feature": "仿真器状态"
+  },
+  {
+    "sourceRow": 867,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "车城协同精细化管控应用",
+    "level1": "干线协调交叉口信控水平评估",
+    "category": "特征场景",
+    "group": "非协调相位绿灯利用率（绿灯利用率）",
+    "feature": "仿真器状态"
+  },
+  {
+    "sourceRow": 868,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "车城协同精细化管控应用",
+    "level1": "干线协调交叉口信控水平评估",
+    "category": "特征场景",
+    "group": "协调相位排队长度（问题诊断）",
+    "feature": "仿真器状态"
+  },
+  {
+    "sourceRow": 869,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "车城协同精细化管控应用",
+    "level1": "干线协调交叉口信控水平评估",
+    "category": "特征场景",
+    "group": "绿灯到达率",
+    "feature": "仿真器状态"
+  },
+  {
+    "sourceRow": 870,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "车城协同精细化管控应用",
+    "level1": "干线协调交叉口信控水平评估",
+    "category": "特征场景",
+    "group": "协调控制指数",
+    "feature": "仿真器状态"
+  },
+  {
+    "sourceRow": 871,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "车城协同精细化管控应用",
+    "level1": "出行需求分析",
+    "category": "特征场景",
+    "group": "出行需求先验信息分析（需求分析列表）",
+    "feature": "仿真器状态"
+  },
+  {
+    "sourceRow": 872,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "车城协同精细化管控应用",
+    "level1": "出行需求分析",
+    "category": "特征场景",
+    "group": "出行需求实时匹配（各片区发生吸引）",
+    "feature": "仿真器状态"
+  },
+  {
+    "sourceRow": 873,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "车城协同精细化管控应用",
+    "level1": "拥堵溯源",
+    "category": "特征场景",
+    "group": "车流动态定位（拥堵空间分布）",
+    "feature": "仿真器状态"
+  },
+  {
+    "sourceRow": 874,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "车城协同精细化管控应用",
+    "level1": "拥堵溯源",
+    "category": "特征场景",
+    "group": "拥堵源动态定位（拥堵路口清单）",
+    "feature": "仿真器状态"
+  },
+  {
+    "sourceRow": 875,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "车城协同精细化管控应用",
+    "level1": "拥堵溯源",
+    "category": "特征场景",
+    "group": "路径流量估计分析（拥堵溯源结果）",
+    "feature": "仿真器状态"
+  },
+  {
+    "sourceRow": 876,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "车城协同精细化管控应用",
+    "level1": "拥堵溯源",
+    "category": "特征场景",
+    "group": "拥堵机理分析（流向特征）",
+    "feature": "仿真器状态"
+  },
+  {
+    "sourceRow": 877,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "车城协同精细化管控应用",
+    "level1": "拥堵溯源",
+    "category": "特征场景",
+    "group": "拥堵缓解策略分析（分析结论）",
+    "feature": "仿真器状态"
+  },
+  {
+    "sourceRow": 878,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "车城协同精细化管控应用",
+    "level1": "城市交通演变规律",
+    "category": "特征场景",
+    "group": "城市建设影响分析（OD分布变化）",
+    "feature": "仿真器状态"
+  },
+  {
+    "sourceRow": 879,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "车城协同精细化管控应用",
+    "level1": "城市交通演变规律",
+    "category": "特征场景",
+    "group": "交通建设引导分析（路段流量变化）",
+    "feature": "仿真器状态"
+  },
+  {
+    "sourceRow": 880,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "车城协同精细化管控应用",
+    "level1": "新建项目交通影响分析",
+    "category": "特征场景",
+    "group": "连续车辆轨迹数据分析",
+    "feature": "仿真器状态"
+  },
+  {
+    "sourceRow": 881,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "车城协同精细化管控应用",
+    "level1": "新建项目交通影响分析",
+    "category": "特征场景",
+    "group": "出行需求演变（参数设置）",
+    "feature": "仿真器状态"
+  },
+  {
+    "sourceRow": 882,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "车城协同精细化管控应用",
+    "level1": "新建项目交通影响分析",
+    "category": "特征场景",
+    "group": "城市交通演变规律（路段流量对比）",
+    "feature": "仿真器状态"
+  },
+  {
+    "sourceRow": 883,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "车城协同精细化管控应用",
+    "level1": "用地开发强度反馈建议",
+    "category": "特征场景",
+    "group": "用地开发强度分析",
+    "feature": "仿真器状态"
+  },
+  {
+    "sourceRow": 884,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "车城协同精细化管控应用",
+    "level1": "用地开发强度反馈建议",
+    "category": "特征场景",
+    "group": "用地反馈建议（开发强度建议）",
+    "feature": "仿真器状态"
+  },
+  {
+    "sourceRow": 885,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "车城协同精细化管控应用",
+    "level1": "跟随车辆的经济驾驶引导",
+    "category": "特征场景",
+    "group": "道路交通信息和轨迹信息分析（路线碳排）",
+    "feature": "仿真器状态"
+  },
+  {
+    "sourceRow": 886,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "车城协同精细化管控应用",
+    "level1": "跟随车辆的经济驾驶引导",
+    "category": "特征场景",
+    "group": "经济驾驶路径优化引导（行程线路）",
+    "feature": "仿真器状态"
+  },
+  {
+    "sourceRow": 887,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "车城协同精细化管控应用",
+    "level1": "基于轨迹数据的碳排放计算模型下的碳排放量化",
+    "category": "特征场景",
+    "group": "车辆轨迹数据分析（各流向车均排放）",
+    "feature": "仿真器状态"
+  },
+  {
+    "sourceRow": 888,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "车城协同精细化管控应用",
+    "level1": "基于轨迹数据的碳排放计算模型下的碳排放量化",
+    "category": "特征场景",
+    "group": "模型的标定与检测（各流向排放对比）",
+    "feature": "仿真器状态"
+  },
+  {
+    "sourceRow": 889,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "车城协同精细化管控应用",
+    "level1": "基于轨迹数据的碳排放计算模型下的碳排放量化",
+    "category": "特征场景",
+    "group": "道路交通能源消耗与碳排放测算（总排放量及时变趋势）",
+    "feature": "仿真器状态"
+  },
+  {
+    "sourceRow": 890,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "车城协同精细化管控应用",
+    "level1": "基于轨迹数据搭建碳排放计算-交易-认证平台",
+    "category": "特征场景",
+    "group": "车辆轨迹和路侧碳排放计算（路网碳排统计）",
+    "feature": "仿真器状态"
+  },
+  {
+    "sourceRow": 891,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "车城协同精细化管控应用",
+    "level1": "基于轨迹数据搭建碳排放计算-交易-认证平台",
+    "category": "特征场景",
+    "group": "碳排放减少量交易（碳账户）",
+    "feature": "仿真器状态"
+  },
+  {
+    "sourceRow": 892,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "车城协同精细化管控应用",
+    "level1": "基于轨迹数据搭建碳排放计算-交易-认证平台",
+    "category": "特征场景",
+    "group": "碳排放过程认证（碳足迹）",
+    "feature": "仿真器状态"
+  },
+  {
+    "sourceRow": 893,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "车城协同精细化管控应用",
+    "level1": "数据分析与特征挖掘",
+    "category": "特征场景",
+    "group": "充电设施数据分析（站点碳排量）",
+    "feature": "仿真器状态"
+  },
+  {
+    "sourceRow": 894,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "车城协同精细化管控应用",
+    "level1": "数据分析与特征挖掘",
+    "category": "特征场景",
+    "group": "停车泊位数据分析（泊位利用/数量）",
+    "feature": "仿真器状态"
+  },
+  {
+    "sourceRow": 895,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "车城协同精细化管控应用",
+    "level1": "数据分析与特征挖掘",
+    "category": "特征场景",
+    "group": "用户数据分析（服务用户数量）",
+    "feature": "仿真器状态"
+  },
+  {
+    "sourceRow": 896,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "车城协同精细化管控应用",
+    "level1": "跨域融合与综合展示",
+    "category": "特征场景",
+    "group": "分析结果综合展示（充电站点碳排分析总览）",
+    "feature": "仿真器状态"
+  },
+  {
+    "sourceRow": 897,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "车城协同精细化管控应用",
+    "level1": "智慧充电及停车引导",
+    "category": "特征场景",
+    "group": "充电及停车需求快速引导",
+    "feature": "仿真器状态"
+  },
+  {
+    "sourceRow": 898,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "车城协同精细化管控应用",
+    "level1": "宏观车辆路径规划",
+    "category": "特征场景",
+    "group": "当前交通状态分析（划目标比例）",
+    "feature": "仿真器状态"
+  },
+  {
+    "sourceRow": 899,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "车城协同精细化管控应用",
+    "level1": "宏观车辆路径规划",
+    "category": "特征场景",
+    "group": "道路交通态势预测（诱导区域设置）",
+    "feature": "仿真器状态"
+  },
+  {
+    "sourceRow": 900,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "车城协同精细化管控应用",
+    "level1": "宏观车辆路径规划",
+    "category": "特征场景",
+    "group": "网联车起止点分析（规划请求次数/服务统计展示）",
+    "feature": "仿真器状态"
+  },
+  {
+    "sourceRow": 901,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "车城协同精细化管控应用",
+    "level1": "宏观车辆路径规划",
+    "category": "特征场景",
+    "group": "交通分配模型",
+    "feature": "仿真器状态"
+  },
+  {
+    "sourceRow": 902,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "车城协同精细化管控应用",
+    "level1": "宏观车辆路径规划",
+    "category": "特征场景",
+    "group": "动态路径诱导（出行导航）",
+    "feature": "仿真器状态"
+  },
+  {
+    "sourceRow": 903,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "数据、产品运营开放出口网站（窗口）建设",
+    "level1": "数据运营服务",
+    "category": "特征场景",
+    "group": "资源清单",
+    "feature": "仿真器状态"
+  },
+  {
+    "sourceRow": 904,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "数据、产品运营开放出口网站（窗口）建设",
+    "level1": "数据运营服务",
+    "category": "特征场景",
+    "group": "产品管理",
+    "feature": "仿真器状态"
+  },
+  {
+    "sourceRow": 905,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "数据、产品运营开放出口网站（窗口）建设",
+    "level1": "产品运营服务（产品中心、开发者中心）",
+    "category": "特征场景",
+    "group": "企业端功能（客户运营服务）",
+    "feature": "仿真器状态"
+  },
+  {
+    "sourceRow": 906,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "数据、产品运营开放出口网站（窗口）建设",
+    "level1": "产品运营服务（产品中心、开发者中心）",
+    "category": "特征场景",
+    "group": "产品服务（产品管理）",
+    "feature": "仿真器状态"
+  },
+  {
+    "sourceRow": 907,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "数据、产品运营开放出口网站（窗口）建设",
+    "level1": "产品运营服务（产品中心、开发者中心）",
+    "category": "特征场景",
+    "group": "订单管理",
+    "feature": "仿真器状态"
+  },
+  {
+    "sourceRow": 908,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "数据、产品运营开放出口网站（窗口）建设",
+    "level1": "产品运营服务（产品中心、开发者中心）",
+    "category": "特征场景",
+    "group": "业务统计",
+    "feature": "仿真器状态"
+  },
+  {
+    "sourceRow": 909,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "数据、产品运营开放出口网站（窗口）建设",
+    "level1": "客户运营服务（产品中心、开发者中心）",
+    "category": "特征场景",
+    "group": "客户管理",
+    "feature": "仿真器状态"
+  },
+  {
+    "sourceRow": 910,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "数据、产品运营开放出口网站（窗口）建设",
+    "level1": "客户运营服务（产品中心、开发者中心）",
+    "category": "特征场景",
+    "group": "账户管理（用户管理）",
+    "feature": "仿真器状态"
+  },
+  {
+    "sourceRow": 911,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "数据、产品运营开放出口网站（窗口）建设",
+    "level1": "客户运营服务（产品中心、开发者中心）",
+    "category": "特征场景",
+    "group": "订购权限管理（上架）",
+    "feature": "仿真器状态"
+  },
+  {
+    "sourceRow": 912,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "数据、产品运营开放出口网站（窗口）建设",
+    "level1": "产品订购（产品订购服务、产品订购流程）",
+    "category": "特征场景",
+    "group": "账号管理体系",
+    "feature": "仿真器状态"
+  },
+  {
+    "sourceRow": 913,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "数据、产品运营开放出口网站（窗口）建设",
+    "level1": "产品订购（产品订购服务、产品订购流程）",
+    "category": "特征场景",
+    "group": "产品中心（产品服务）",
+    "feature": "仿真器状态"
+  },
+  {
+    "sourceRow": 914,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "数据、产品运营开放出口网站（窗口）建设",
+    "level1": "产品订购（产品订购服务、产品订购流程）",
+    "category": "特征场景",
+    "group": "开发者中心（开发文档）",
+    "feature": "仿真器状态"
+  },
+  {
+    "sourceRow": 915,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "数据、产品运营开放出口网站（窗口）建设",
+    "level1": "订单管理",
+    "category": "特征场景",
+    "group": "订单管理",
+    "feature": "仿真器状态"
+  },
+  {
+    "sourceRow": 916,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "数据、产品运营开放出口网站（窗口）建设",
+    "level1": "订单管理",
+    "category": "特征场景",
+    "group": "调用记录",
+    "feature": "仿真器状态"
+  },
+  {
+    "sourceRow": 917,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "数据、产品运营开放出口网站（窗口）建设",
+    "level1": "业务统计",
+    "category": "特征场景",
+    "group": "调用统计",
+    "feature": "仿真器状态"
+  },
+  {
+    "sourceRow": 918,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "数据、产品运营开放出口网站（窗口）建设",
+    "level1": "业务统计",
+    "category": "特征场景",
+    "group": "结算统计",
+    "feature": "仿真器状态"
+  },
+  {
+    "sourceRow": 919,
+    "system": "车城网智能应用平台系统开发服务",
+    "subsystem": "数据、产品运营开放出口网站（窗口）建设",
+    "level1": "业务统计",
+    "category": "特征场景",
+    "group": "账单统计",
+    "feature": "仿真器状态"
+  }
+]
